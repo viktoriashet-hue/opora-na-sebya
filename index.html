@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Опора на себя — телесно-эмоциональный практикум</title>
+<meta name="description" content="4 недели, где вы не получаете новые знания, а собираете новый телесный опыт — выбирать себя и оставаться в безопасности. Практикум Анны для женщин.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Опора на себя — телесно-эмоциональный практикум">
+<meta property="og:description" content="Головой вы всё понимаете. Будем переучивать тело. Камерный практикум тренировки нервной системы.">
+<meta property="og:image" content="images/hero_cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231A1E2E'/%3E%3Crect x='14' y='12' width='4' height='13' fill='%23C9963D'/%3E%3Cpath d='M16 6 L20 12 L12 12 Z' fill='%23C9963D'/%3E%3Cpath d='M18 10 L27 7' stroke='%23e0b765' stroke-width='1.4'/%3E%3Cpath d='M18 13 L26 14' stroke='%23e0b765' stroke-width='1'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --midnight:#1A1E2E;
+    --midnight-2:#222740;
+    --midnight-3:#2a3050;
+    --ivory:#F5F0E8;
+    --ivory-2:#ebe3d6;
+    --gold:#C9963D;
+    --gold-soft:#e0b765;
+    --gold-deep:#a97c2a;
+    --terra:#B05A3A;
+    --terra-soft:#cc7a56;
+    --graphite:#2C2C2C;
+    --sage:#8A9E8C;
+    --sage-deep:#5f7561;
+    --text-light:rgba(245,240,232,0.78);
+    --text-light-mute:rgba(245,240,232,0.5);
+    --text-dark:#2C2C2C;
+    --text-dark-soft:rgba(44,44,44,0.74);
+    --line-light:rgba(201,150,61,0.22);
+    --line-dark:rgba(44,44,44,0.14);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--midnight);
+    color:var(--text-light);
+    font-family:'Inter',sans-serif;
+    font-size:17px;line-height:1.7;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--gold);color:var(--midnight);}
+  h1,h2,h3,h4,.serif{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.08;margin:0;letter-spacing:0;}
+  p{margin:0;text-wrap:pretty;}
+  a{color:var(--gold-soft);}
+  .mont{font-family:'Montserrat',sans-serif;letter-spacing:0.22em;text-transform:uppercase;}
+  .container{max-width:1080px;margin:0 auto;padding:0 32px;position:relative;z-index:2;}
+  .narrow{max-width:780px;margin:0 auto;}
+
+  /* sections base */
+  section{padding:130px 0;position:relative;}
+  .on-dark{background:var(--midnight);color:var(--text-light);}
+  .on-light{background:var(--ivory);color:var(--text-dark);}
+  .on-sage{background:linear-gradient(165deg,#e7e9e2,#dde2d8);color:var(--text-dark);}
+
+  .eyebrow{font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:0.4em;text-transform:uppercase;font-weight:600;color:var(--gold);margin-bottom:22px;display:flex;align-items:center;gap:14px;justify-content:center;}
+  .eyebrow::before,.eyebrow::after{content:"";width:30px;height:1px;background:var(--gold);opacity:0.6;}
+  .eyebrow.left{justify-content:flex-start;}
+  .eyebrow.left::before{display:none;}
+  h2.title{font-size:clamp(34px,5vw,58px);font-weight:500;line-height:1.06;text-wrap:balance;}
+  .on-dark h2.title{color:var(--ivory);}
+  .on-light h2.title,.on-sage h2.title{color:var(--midnight);}
+  .lead{font-size:19px;line-height:1.65;margin-top:24px;}
+  .on-dark .lead{color:var(--text-light);}
+  .on-light .lead{color:var(--text-dark-soft);}
+  .center{text-align:center;}
+  em.gold{color:var(--gold);font-style:italic;}
+  em.terra{color:var(--terra);font-style:italic;}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;gap:14px;padding:19px 42px;border-radius:2px;font-family:'Montserrat',sans-serif;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;text-decoration:none;cursor:pointer;border:none;transition:all .35s ease;}
+  .btn-gold{background:linear-gradient(135deg,var(--gold-soft),var(--gold-deep));color:var(--midnight);box-shadow:0 16px 40px -14px rgba(201,150,61,0.7);position:relative;overflow:hidden;animation:goldPulse 3.5s ease-in-out infinite;}
+  @keyframes goldPulse{0%,100%{box-shadow:0 16px 40px -14px rgba(201,150,61,0.6),0 0 0 0 rgba(201,150,61,0.35);}50%{box-shadow:0 18px 46px -14px rgba(201,150,61,0.8),0 0 0 12px rgba(201,150,61,0);}}
+  .btn-gold:hover{transform:translateY(-2px);}
+  .btn-ghost{background:transparent;color:var(--gold);border:1px solid var(--gold);}
+  .btn-ghost:hover{background:rgba(201,150,61,0.1);}
+  .btn .arr{width:9px;height:9px;border-right:1.5px solid currentColor;border-top:1.5px solid currentColor;transform:rotate(45deg);transition:transform .3s;}
+  .btn:hover .arr{transform:rotate(45deg) translate(3px,-3px);}
+
+  /* ───── HERO ───── */
+  .hero{position:relative;background:var(--midnight);overflow:hidden;}
+  .hero-composite{display:block;width:100%;}
+  .hero-composite img{width:100%;height:auto;display:block;}
+  .hero-mobile{display:none;}
+  .hero-bg{position:absolute;inset:0;z-index:0;}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 60%;}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(26,30,46,0.82) 0%,rgba(26,30,46,0.35) 42%,rgba(26,30,46,0.55) 100%);}
+  .hero-inner{position:relative;z-index:3;max-width:1080px;margin:0 auto;padding:130px 32px 80px;width:100%;text-align:center;}
+  .hero-kicker{font-family:'Montserrat',sans-serif;font-size:12px;letter-spacing:0.4em;text-transform:uppercase;color:var(--gold);margin-bottom:30px;}
+  .hero h1{font-size:clamp(40px,6.4vw,84px);font-weight:500;line-height:1.0;color:var(--ivory);letter-spacing:-0.01em;margin-bottom:16px;text-shadow:0 4px 40px rgba(0,0,0,0.4);}
+  .hero h1 .it{font-style:italic;color:var(--gold-soft);}
+  .hero-sub{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,32px);font-style:italic;color:var(--ivory);max-width:760px;margin:0 auto 20px;line-height:1.3;text-shadow:0 2px 24px rgba(0,0,0,0.5);}
+  .hero-desc{font-size:17px;color:var(--text-light);max-width:560px;margin:0 auto 42px;}
+  .hero-cta{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;}
+  /* lighthouse beacon flicker */
+  .beacon{position:absolute;top:24%;right:14%;width:10px;height:10px;border-radius:50%;background:var(--gold-soft);z-index:2;box-shadow:0 0 20px 6px rgba(224,183,101,0.7);animation:flicker 4s ease-in-out infinite;}
+  @keyframes flicker{0%,100%{opacity:0.35;transform:scale(0.85);}50%{opacity:1;transform:scale(1.15);}}
+  .scroll-hint{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);z-index:3;font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:0.28em;text-transform:uppercase;color:var(--text-light-mute);display:flex;flex-direction:column;align-items:center;gap:10px;}
+  .scroll-hint .dot{width:1px;height:38px;background:linear-gradient(to bottom,var(--gold),transparent);animation:scrollDot 2.2s ease-in-out infinite;}
+  @keyframes scrollDot{0%{opacity:0;transform:translateY(-8px);}50%{opacity:1;}100%{opacity:0;transform:translateY(8px);}}
+  /* hero responsive: composite on desktop, live text on mobile */
+  @media(max-width:820px){
+    .hero-composite{display:none;}
+    .hero-mobile{display:block;position:relative;}
+    .hero-mobile .hm-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;display:block;}
+    .hero-mobile-text{background:var(--midnight);padding:40px 22px 54px;text-align:left;}
+    .hero-mobile-text .hk{font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;}
+    .hero-mobile-text h1{font-family:'Cormorant Garamond',serif;font-size:clamp(38px,11vw,56px);font-weight:500;color:var(--ivory);line-height:1.0;margin-bottom:14px;}
+    .hero-mobile-text h1 .it{font-style:italic;color:var(--gold-soft);}
+    .hero-mobile-text p{font-size:15.5px;color:var(--text-light);margin-bottom:30px;}
+    .hero-mobile-text .btn{width:100%;justify-content:center;}
+    .hero-mobile-text .hm-start{margin-top:18px;font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-light-mute);}
+    .hero-mobile-text .hm-start b{color:var(--gold-soft);}
+  }
+
+  /* ───── SLIDER (zажим) ───── */
+  .gauge-card{max-width:720px;margin:0 auto;background:var(--midnight-2);border:1px solid var(--line-light);border-radius:14px;padding:48px 46px;transition:background .8s ease;}
+  .gauge-labels{display:flex;justify-content:space-between;font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-light-mute);margin-bottom:18px;gap:20px;}
+  .gauge-labels span:last-child{text-align:right;}
+  input[type=range].gauge{width:100%;-webkit-appearance:none;appearance:none;height:4px;border-radius:4px;background:linear-gradient(to right,var(--sage),var(--gold),var(--terra));outline:none;margin:8px 0 30px;}
+  input[type=range].gauge::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:28px;height:28px;border-radius:50%;background:var(--ivory);border:3px solid var(--gold);cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,0.4);transition:transform .2s;}
+  input[type=range].gauge::-webkit-slider-thumb:hover{transform:scale(1.12);}
+  input[type=range].gauge::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:var(--ivory);border:3px solid var(--gold);cursor:pointer;}
+  .gauge-val{text-align:center;}
+  .gauge-num{font-family:'Cormorant Garamond',serif;font-size:64px;color:var(--gold-soft);line-height:1;font-weight:500;}
+  .gauge-num small{font-size:24px;color:var(--text-light-mute);}
+  .gauge-feedback{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:var(--ivory);margin-top:14px;line-height:1.4;min-height:60px;transition:opacity .3s;}
+
+  /* ───── RECOGNITION (pains) ───── */
+  .pain-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:60px;}
+  .pain{display:flex;gap:18px;align-items:flex-start;padding:26px 28px;background:rgba(176,90,58,0.08);border:1px solid rgba(176,90,58,0.25);border-left:3px solid var(--terra);border-radius:0 10px 10px 0;}
+  .pain .q{flex-shrink:0;font-family:'Cormorant Garamond',serif;font-size:40px;line-height:0.7;color:var(--terra);opacity:0.6;}
+  .pain p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;line-height:1.4;color:var(--ivory);}
+  @media(max-width:760px){.pain-grid{grid-template-columns:1fr;}}
+
+  /* ───── METHOD (ice/lighthouse) ───── */
+  .method-row{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+  .method-row.rev .m-img{order:2;}
+  .m-img{position:relative;aspect-ratio:1/1;}
+  .m-img img{width:100%;height:100%;object-fit:contain;display:block;mix-blend-mode:lighten;filter:contrast(1.08) saturate(1.05);-webkit-mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 48%,transparent 82%);mask-image:radial-gradient(ellipse 70% 70% at 50% 50%,#000 48%,transparent 82%);}
+  .m-img::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 50% 48%,rgba(201,150,61,0.12),transparent 70%);pointer-events:none;}
+  .m-quote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:26px;line-height:1.35;color:var(--ivory);margin:24px 0;border-left:2px solid var(--gold);padding-left:22px;}
+  @media(max-width:820px){.method-row{grid-template-columns:1fr;gap:36px;}.method-row.rev .m-img{order:0;}}
+
+  /* big method quote */
+  .method-bigquote{max-width:860px;margin:0 auto 70px;text-align:center;}
+  .method-bigquote .bq{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(26px,4vw,40px);line-height:1.3;color:var(--ivory);}
+  .method-bigquote .bq .gold{color:var(--gold-soft);}
+  .method-bigquote .bq-mark{font-family:'Cormorant Garamond',serif;font-size:70px;color:var(--gold);opacity:0.4;line-height:0.4;}
+  .micro-cta{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-family:'Montserrat',sans-serif;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;font-weight:600;color:var(--gold-soft);text-decoration:none;border-bottom:1px solid rgba(201,150,61,0.4);padding-bottom:4px;transition:all .3s;}
+  .micro-cta:hover{color:var(--gold);border-color:var(--gold);gap:14px;}
+
+  /* group format mini-card (replaces 2nd lighthouse) */
+  .group-format{background:var(--midnight-2);border:1px solid var(--line-light);border-radius:14px;padding:30px 32px;display:flex;flex-direction:column;gap:18px;}
+  .gf-row{display:flex;align-items:baseline;gap:16px;}
+  .gf-n{flex-shrink:0;font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--gold-soft);line-height:1;min-width:78px;}
+  .gf-l{font-size:14.5px;color:var(--text-light);line-height:1.5;}
+
+  /* group format mini-card (replaces 2nd lighthouse) */
+  .group-card{background:var(--midnight-2);border:1px solid var(--line-light);border-radius:16px;padding:38px 40px;}
+  .group-card h3{font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--ivory);margin-bottom:18px;}
+  .group-card .gc-quote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:21px;color:var(--gold-soft);line-height:1.4;margin-bottom:24px;border-left:2px solid var(--gold);padding-left:18px;}
+  .group-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px;}
+  .group-list li{display:flex;gap:14px;align-items:flex-start;font-size:15px;color:var(--text-light);line-height:1.5;}
+  .group-list .gi{flex-shrink:0;width:34px;height:34px;border-radius:50%;background:rgba(201,150,61,0.14);border:1px solid var(--gold-deep);display:grid;place-items:center;color:var(--gold-soft);}
+  .group-list li strong{color:var(--ivory);font-weight:600;}
+
+  /* ───── PROGRAM (shadow flip cards) ───── */
+  .weeks{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:64px;}
+  .week-card{position:relative;height:430px;perspective:1600px;cursor:pointer;}
+  .week-inner{position:relative;width:100%;height:100%;transition:transform .8s cubic-bezier(0.4,0.2,0.2,1);transform-style:preserve-3d;}
+  .week-card.flipped .week-inner{transform:rotateY(180deg);}
+  .week-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;padding:32px 32px;display:flex;flex-direction:column;overflow:hidden;}
+  .week-front{background:var(--ivory);border:1px solid var(--ivory-2);}
+  .week-back{background:linear-gradient(165deg,var(--midnight-2),var(--midnight));border:1px solid var(--gold-deep);transform:rotateY(180deg);color:var(--ivory);}
+  .week-no{font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:0.26em;text-transform:uppercase;font-weight:700;color:var(--terra);margin-bottom:14px;}
+  .week-front h3{font-family:'Cormorant Garamond',serif;font-size:27px;color:var(--midnight);margin-bottom:10px;line-height:1.1;}
+  .week-front p{font-size:14px;color:var(--text-dark-soft);line-height:1.55;}
+  .week-flip-hint{margin-top:auto;display:inline-flex;align-items:center;gap:9px;font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;color:var(--gold-deep);}
+  .week-flip-hint .ic{width:24px;height:24px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-size:12px;color:var(--gold-deep);}
+  .week-back .shadow-label{font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:16px;display:flex;align-items:center;gap:10px;}
+  .week-back .shadow-label::before{content:"";width:18px;height:1px;background:var(--gold);}
+  .week-back .shadow-fear{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:25px;line-height:1.35;color:var(--ivory);}
+  .week-back .back-foot{margin-top:auto;font-size:13.5px;color:var(--text-light);line-height:1.55;}
+  /* week result line + progress */
+  .week-result{margin-top:12px;padding-top:12px;border-top:1px solid var(--ivory-2);font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;line-height:1.35;color:var(--terra);}
+  .week-front .week-flip-hint{margin-top:14px;}
+  .weeks-progress{display:flex;align-items:center;justify-content:center;gap:0;max-width:520px;margin:46px auto 0;}
+  .weeks-progress .wp-dot{width:13px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(201,150,61,0.18);flex-shrink:0;}
+  .weeks-progress .wp-line{flex:1;height:2px;background:linear-gradient(90deg,var(--gold),rgba(201,150,61,0.3));}
+  .weeks-progress .wp-label{position:absolute;}
+  .weeks-ends{display:flex;justify-content:space-between;max-width:520px;margin:12px auto 0;font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold-deep);font-weight:600;}
+  @media(max-width:760px){.weeks{grid-template-columns:1fr;}}
+
+  /* ───── CASES ───── */
+  .cases-track{display:flex;gap:24px;overflow-x:auto;padding:60px 0 30px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:thin;}
+  .cases-track::-webkit-scrollbar{height:6px;}
+  .cases-track::-webkit-scrollbar-thumb{background:var(--gold-deep);border-radius:6px;}
+  .case{flex:0 0 86%;max-width:680px;scroll-snap-align:center;border-radius:16px;overflow:hidden;border:1px solid var(--line-dark);box-shadow:0 30px 70px -30px rgba(0,0,0,0.5);background:var(--ivory);}
+  @media(min-width:900px){.case{flex:0 0 560px;}}
+  .case-who{padding:22px 34px;font-family:'Montserrat',sans-serif;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;color:var(--gold-deep);background:var(--ivory-2);display:flex;align-items:center;gap:14px;}
+  .case-av{flex-shrink:0;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:#fff;letter-spacing:0;text-transform:none;}
+  .case-before{background:var(--midnight);color:var(--text-light);padding:34px;}
+  .case-stage{font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:0.26em;text-transform:uppercase;font-weight:700;margin-bottom:14px;}
+  .case-before .case-stage{color:var(--terra-soft);}
+  .case-before p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;line-height:1.45;color:var(--ivory);}
+  .case-mech{background:linear-gradient(135deg,rgba(201,150,61,0.2),rgba(176,90,58,0.12));padding:28px 34px;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);position:relative;}
+  .case-mech::before{content:"✦ Ключ";position:absolute;top:-11px;left:34px;background:var(--gold);color:var(--midnight);font-family:'Montserrat',sans-serif;font-size:9px;letter-spacing:0.18em;text-transform:uppercase;font-weight:700;padding:3px 12px;border-radius:999px;}
+  .case-mech .case-stage{color:var(--gold-deep);}
+  .case-mech p{font-size:14px;line-height:1.65;color:var(--text-dark-soft);}
+  .case-mech p strong{color:var(--terra);font-weight:600;}
+  .case-after{background:var(--ivory);padding:34px;}
+  .case-after .case-stage{color:var(--sage-deep);}
+  .case-after .after-q{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;line-height:1.45;color:var(--midnight);margin-bottom:22px;}
+  .case-results{display:flex;flex-direction:column;gap:10px;}
+  .case-results .r{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--text-dark-soft);}
+  .case-results .r::before{content:"";flex-shrink:0;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-top:8px;}
+  .cases-hint{text-align:center;font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-dark-soft);opacity:0.7;}
+
+  /* ───── RESULTS (roots & wings) ───── */
+  .rw-wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-top:30px;}
+  .rw-img{position:relative;aspect-ratio:1/1;}
+  .rw-img img{width:100%;height:100%;object-fit:contain;display:block;mix-blend-mode:lighten;filter:contrast(1.08) saturate(1.05);-webkit-mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 50%,transparent 84%);mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 50%,transparent 84%);}
+  .rw-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:18px;}
+  .rw-list li{display:flex;gap:16px;align-items:flex-start;font-size:16.5px;line-height:1.55;color:var(--text-light);}
+  .rw-list .ic{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--gold-soft),var(--gold-deep));color:var(--midnight);display:grid;place-items:center;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;margin-top:1px;}
+  .rw-list li strong{color:var(--ivory);font-weight:600;}
+  .rw-list li.primary{background:rgba(201,150,61,0.1);border:1px solid var(--gold-deep);border-radius:12px;padding:18px 20px;margin:-4px 0;}
+  .rw-list li.primary .ic{width:34px;height:34px;}
+  .rw-list li.primary span:last-child{font-size:18px;}
+  .rw-cta{margin-top:36px;}
+  /* expert facts + education */
+  .facts-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0 22px;}
+  .fact{background:rgba(176,90,58,0.06);border:1px solid var(--line-dark);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:16px 18px;}
+  .fact .ft{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--midnight);line-height:1.1;margin-bottom:5px;}
+  .fact .fd{font-size:12.5px;color:var(--text-dark-soft);line-height:1.45;}
+  .edu{margin-top:8px;border:1px solid var(--line-dark);border-radius:10px;overflow:hidden;}
+  .edu-q{display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;padding:16px 20px;font-family:'Montserrat',sans-serif;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;font-weight:600;color:var(--terra);user-select:none;}
+  .edu-q .et{width:26px;height:26px;border-radius:50%;border:1px solid var(--gold-deep);display:grid;place-items:center;font-size:16px;color:var(--gold-deep);transition:transform .35s;flex-shrink:0;}
+  .edu.open .edu-q .et{transform:rotate(45deg);background:var(--gold);color:#fff;border-color:var(--gold);}
+  .edu-a{max-height:0;overflow:hidden;transition:max-height .4s ease;}
+  .edu.open .edu-a{max-height:300px;}
+  .edu-a ul{list-style:none;margin:0;padding:0 20px 18px;display:flex;flex-direction:column;gap:9px;}
+  .edu-a li{font-size:14px;color:var(--text-dark-soft);padding-left:18px;position:relative;line-height:1.5;}
+  .edu-a li::before{content:"—";position:absolute;left:0;color:var(--gold-deep);}
+  .edu-a li strong{color:var(--midnight);font-weight:600;}
+  @media(max-width:560px){.facts-grid{grid-template-columns:1fr;}}
+  @media(max-width:820px){.rw-wrap{grid-template-columns:1fr;gap:36px;}}
+
+  /* ───── ABOUT ANNA ───── */
+  .about-wrap{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center;}
+  .about-photo{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;border:1px solid var(--line-dark);box-shadow:0 30px 70px -28px rgba(0,0,0,0.4);}
+  .about-photo img{width:100%;height:100%;object-fit:cover;}
+  .about-photo .ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(160deg,#e9e1d4,#dccfbb);color:var(--text-dark-soft);text-align:center;padding:24px;}
+  .about-photo .ph .lbl{font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:0.28em;text-transform:uppercase;color:var(--terra);font-weight:600;}
+  .about-photo .ph .hint{font-family:'Montserrat',sans-serif;font-size:11px;color:var(--text-dark-soft);line-height:1.5;}
+  .about-name{font-family:'Cormorant Garamond',serif;font-size:40px;color:var(--midnight);margin-bottom:6px;}
+  .about-role{font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--terra);font-weight:600;margin-bottom:24px;}
+  .about-wrap p{color:var(--text-dark-soft);margin-bottom:16px;font-size:16.5px;line-height:1.75;}
+  .about-wrap p strong{color:var(--midnight);font-weight:600;}
+  .about-quote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:21px;line-height:1.5;color:var(--terra);border-left:2px solid var(--terra);padding-left:18px;margin:22px 0;}
+  .about-creds{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px;padding-top:26px;border-top:1px solid var(--line-dark);}
+  .about-creds .n{font-family:'Cormorant Garamond',serif;font-size:38px;color:var(--terra);line-height:1;}
+  .about-creds .l{font-size:12.5px;color:var(--text-dark-soft);margin-top:6px;line-height:1.4;}
+  @media(max-width:760px){.about-wrap{grid-template-columns:1fr;gap:32px;}.about-photo{max-width:260px;margin:0 auto;}}
+
+  /* ───── OFFER / TARIFFS ───── */
+  .offer{background:var(--midnight);position:relative;overflow:hidden;}
+  .offer::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:600px;height:400px;background:radial-gradient(ellipse,rgba(201,150,61,0.16),transparent 70%);pointer-events:none;}
+  .throne-img{max-width:380px;margin:0 auto 40px;position:relative;}
+  .throne-img img{width:100%;display:block;mix-blend-mode:lighten;filter:contrast(1.1) saturate(1.06);-webkit-mask-image:radial-gradient(ellipse 70% 74% at 50% 46%,#000 46%,transparent 80%);mask-image:radial-gradient(ellipse 70% 74% at 50% 46%,#000 46%,transparent 80%);}
+  .seats{max-width:520px;margin:0 auto 44px;padding:20px 28px;background:rgba(176,90,58,0.1);border:1px solid rgba(176,90,58,0.35);border-radius:10px;display:flex;align-items:center;gap:18px;justify-content:center;}
+  .seats .dots{display:flex;gap:6px;}
+  .seats .d{width:13px;height:13px;border-radius:50%;border:1px solid var(--gold);}
+  .seats .d.taken{background:var(--gold);}
+  .seats .txt{font-size:14px;color:var(--text-light);}
+  .seats .txt strong{color:var(--ivory);font-weight:600;}
+  .tariffs{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:840px;margin:0 auto;}
+  .tariff{background:var(--midnight-2);border:1px solid var(--line-light);border-radius:16px;padding:44px 40px;display:flex;flex-direction:column;}
+  .tariff.feat{border-color:var(--gold);box-shadow:0 30px 80px -30px rgba(201,150,61,0.4);position:relative;}
+  .tariff.feat::before{content:"Рекомендуем";position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--gold-soft),var(--gold-deep));color:var(--midnight);font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;font-weight:700;padding:5px 16px;border-radius:999px;}
+  .tariff h3{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--ivory);margin-bottom:6px;}
+  .tariff .sub{font-size:13.5px;color:var(--text-light-mute);margin-bottom:24px;}
+  .tariff .price{font-family:'Cormorant Garamond',serif;font-size:50px;color:var(--gold-soft);line-height:1;margin-bottom:6px;}
+  .tariff .price small{font-size:20px;color:var(--text-light-mute);}
+  .tariff .pfine{font-size:12.5px;color:var(--text-light-mute);margin-bottom:26px;}
+  .tariff ul{list-style:none;padding:0;margin:0 0 30px;display:flex;flex-direction:column;gap:11px;flex:1;}
+  .tariff ul li{font-size:14px;color:var(--text-light);padding-left:24px;position:relative;line-height:1.5;}
+  .tariff ul li::before{content:"";position:absolute;left:0;top:8px;width:12px;height:1px;background:var(--gold);}
+  .tariff ul li strong{color:var(--ivory);font-weight:600;}
+  @media(max-width:760px){.tariffs{grid-template-columns:1fr;}}
+
+  /* offer card */
+  .offer-card{max-width:640px;margin:0 auto;background:var(--midnight-2);border:1px solid var(--gold);border-radius:18px;padding:48px 46px;box-shadow:0 30px 80px -30px rgba(201,150,61,0.4);}
+  .oc-head h3{font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--ivory);margin-bottom:6px;}
+  .oc-sub{font-size:13.5px;color:var(--text-light-mute);margin-bottom:28px;}
+  .oc-price-row{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:28px;}
+  .oc-price{display:flex;align-items:baseline;gap:14px;}
+  .oc-old{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--text-light-mute);text-decoration:line-through;text-decoration-color:var(--terra);display:none;}
+  .oc-old.show{display:inline;}
+  .oc-now{font-family:'Cormorant Garamond',serif;font-size:54px;color:var(--gold-soft);line-height:1;}
+  .oc-badge{font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:var(--midnight);background:linear-gradient(135deg,var(--gold-soft),var(--gold-deep));padding:6px 14px;border-radius:999px;}
+  .oc-badge.hide{display:none;}
+  .oc-list{list-style:none;padding:0;margin:0 0 30px;display:flex;flex-direction:column;gap:11px;}
+  .oc-list li{font-size:14.5px;color:var(--text-light);padding-left:24px;position:relative;line-height:1.5;}
+  .oc-list li::before{content:"";position:absolute;left:0;top:9px;width:13px;height:1px;background:var(--gold);}
+  .oc-code{background:rgba(201,150,61,0.07);border:1px solid var(--line-light);border-radius:12px;padding:22px 24px;margin-bottom:28px;}
+  .oc-code-label{font-size:13px;color:var(--text-light-mute);margin-bottom:14px;}
+  .oc-code-row{display:flex;gap:10px;}
+  .oc-code-row input{flex:1;padding:14px 18px;background:var(--midnight);border:1px solid var(--line-light);border-radius:8px;color:var(--ivory);font-family:'Inter',sans-serif;font-size:15px;outline:none;transition:border-color .3s;}
+  .oc-code-row input:focus{border-color:var(--gold);}
+  .oc-code-btn{padding:14px 24px;white-space:nowrap;}
+  .oc-code-msg{margin-top:12px;font-size:13.5px;min-height:20px;}
+  .oc-code-msg.ok{color:var(--gold-soft);}
+  .oc-code-msg.no{color:var(--terra-soft);}
+  .oc-cta{text-align:center;}
+  .oc-cta .btn{width:100%;justify-content:center;}
+  .oc-cta-fine{margin-top:14px;font-size:12.5px;color:var(--text-light-mute);line-height:1.5;}
+  @media(max-width:560px){.offer-card{padding:34px 22px;}.oc-code-row{flex-direction:column;}.oc-now{font-size:46px;}}
+
+  /* ───── FINAL ───── */
+  .final-card{max-width:780px;margin:0 auto;text-align:center;background:linear-gradient(165deg,var(--midnight-2),var(--midnight));border:1px solid var(--gold-deep);border-radius:18px;padding:72px 54px;position:relative;overflow:hidden;}
+  .final-card::before{content:"";position:absolute;top:-60px;left:50%;transform:translateX(-50%);width:300px;height:300px;background:radial-gradient(circle,rgba(201,150,61,0.2),transparent 70%);}
+  .final-card h2{position:relative;font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4.4vw,46px);color:var(--ivory);line-height:1.1;margin-bottom:18px;}
+  .final-card .it{font-style:italic;color:var(--gold-soft);}
+  .final-card p{position:relative;color:var(--text-light);font-size:16.5px;margin-bottom:34px;}
+
+  /* ───── breathe button ───── */
+  .breathe-btn{position:fixed;right:24px;bottom:24px;z-index:60;width:64px;height:64px;border-radius:50%;background:rgba(26,30,46,0.85);backdrop-filter:blur(10px);border:1px solid var(--gold);color:var(--gold-soft);font-family:'Montserrat',sans-serif;font-size:8px;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.3;transition:transform .3s,box-shadow .3s;box-shadow:0 8px 30px -8px rgba(0,0,0,0.6);animation:breatheIdle 5s ease-in-out infinite;}
+  @keyframes breatheIdle{0%,100%{box-shadow:0 8px 30px -8px rgba(0,0,0,0.6),0 0 0 0 rgba(201,150,61,0.4);}50%{box-shadow:0 8px 30px -8px rgba(0,0,0,0.6),0 0 0 10px rgba(201,150,61,0);}}
+  .breathe-btn:hover{transform:scale(1.08);}
+  .breathe-overlay{position:fixed;inset:0;z-index:100;background:rgba(16,19,30,0.96);backdrop-filter:blur(8px);display:none;flex-direction:column;align-items:center;justify-content:center;gap:40px;opacity:0;transition:opacity .6s ease;}
+  .breathe-overlay.show{display:flex;opacity:1;}
+  .breathe-circle{width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(201,150,61,0.5),rgba(201,150,61,0.05));border:2px solid var(--gold-soft);display:grid;place-items:center;font-family:'Montserrat',sans-serif;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:var(--ivory);}
+  .breathe-circle.run{animation:breatheCycle 12s ease-in-out infinite;}
+  @keyframes breatheCycle{0%{transform:scale(0.7);}33%{transform:scale(1.25);}66%{transform:scale(1.25);}100%{transform:scale(0.7);}}
+  .breathe-text{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--ivory);text-align:center;max-width:400px;}
+  .breathe-close{position:absolute;top:28px;right:28px;background:none;border:1px solid var(--line-light);color:var(--text-light);width:42px;height:42px;border-radius:50%;cursor:pointer;font-size:18px;}
+
+  /* reveal */
+  .rev{opacity:0;transform:translateY(34px);transition:opacity 1s cubic-bezier(0.2,0.7,0.2,1),transform 1s cubic-bezier(0.2,0.7,0.2,1);transition-delay:var(--d,0ms);}
+  .rev.in{opacity:1;transform:translateY(0);}
+
+  footer{background:var(--midnight);border-top:1px solid var(--line-light);padding:40px 0;text-align:center;color:var(--text-light-mute);font-size:13px;}
+
+  /* scroll progress */
+  .progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--gold-soft),var(--terra));width:0;z-index:120;box-shadow:0 0 10px rgba(201,150,61,0.6);}
+
+  /* sticky CTA */
+  .sticky-cta{position:fixed;bottom:0;left:0;right:0;z-index:55;background:rgba(20,23,36,0.92);backdrop-filter:blur(14px);border-top:1px solid var(--gold-deep);padding:14px 24px;display:flex;align-items:center;justify-content:center;gap:24px;transform:translateY(120%);transition:transform .45s cubic-bezier(0.3,0.7,0.2,1);}
+  .sticky-cta.show{transform:translateY(0);}
+  .sticky-cta .sc-text{color:var(--ivory);font-size:14px;}
+  .sticky-cta .sc-text strong{color:var(--gold-soft);font-weight:600;}
+  .sticky-cta .sc-text .sc-mute{color:var(--text-light-mute);}
+  .sticky-cta .btn{padding:13px 30px;animation:none;}
+  @media(max-width:640px){.sticky-cta{gap:12px;padding:11px 14px;flex-direction:column;}.sticky-cta .sc-text{font-size:12.5px;text-align:center;}.sticky-cta .btn{width:100%;justify-content:center;padding:13px 20px;}.breathe-btn{bottom:90px;}}
+
+  /* countdown */
+  .countdown{display:flex;justify-content:center;gap:18px;margin:34px 0 0;flex-wrap:wrap;}
+  .cd-cell{background:var(--midnight-2);border:1px solid var(--line-light);border-radius:12px;padding:16px 22px;min-width:84px;text-align:center;}
+  .cd-num{font-family:'Cormorant Garamond',serif;font-size:44px;color:var(--gold-soft);line-height:1;}
+  .cd-lbl{font-family:'Montserrat',sans-serif;font-size:9px;letter-spacing:0.18em;text-transform:uppercase;color:var(--text-light-mute);margin-top:8px;}
+  .cd-start{text-align:center;font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);margin-top:22px;}
+
+  /* not for you */
+  .nfy-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:54px;}
+  .nfy{padding:34px 36px;border-radius:14px;}
+  .nfy.no{background:rgba(176,90,58,0.07);border:1px solid rgba(176,90,58,0.28);}
+  .nfy.yes{background:rgba(138,158,140,0.1);border:1px solid rgba(138,158,140,0.4);}
+  .nfy h3{font-family:'Cormorant Garamond',serif;font-size:26px;margin-bottom:20px;display:flex;align-items:center;gap:12px;}
+  .nfy.no h3{color:var(--terra);}
+  .nfy.yes h3{color:var(--sage-deep);}
+  .nfy .mark{flex-shrink:0;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:15px;font-weight:700;}
+  .nfy.no .mark{background:rgba(176,90,58,0.18);color:var(--terra);}
+  .nfy.yes .mark{background:rgba(138,158,140,0.25);color:var(--sage-deep);}
+  .nfy ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px;}
+  .nfy ul li{font-size:15.5px;line-height:1.5;color:var(--text-dark-soft);padding-left:24px;position:relative;}
+  .nfy ul li::before{position:absolute;left:0;top:0;font-weight:700;}
+  .nfy.no ul li::before{content:"✕";color:var(--terra);}
+  .nfy.yes ul li::before{content:"✓";color:var(--sage-deep);}
+  @media(max-width:760px){.nfy-grid{grid-template-columns:1fr;gap:18px;}}
+
+  /* format details */
+  .fmt-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:54px;background:var(--line-light);border:1px solid var(--line-light);border-radius:14px;overflow:hidden;}
+  .fmt-cell{background:var(--midnight);padding:34px 26px;text-align:center;}
+  .fmt-cell .fn{font-family:'Cormorant Garamond',serif;font-size:38px;color:var(--gold-soft);line-height:1;margin-bottom:10px;}
+  .fmt-cell .fl{font-size:13.5px;color:var(--text-light);line-height:1.45;}
+  @media(max-width:760px){.fmt-grid{grid-template-columns:1fr 1fr;}}
+
+  /* guarantee */
+  .guarantee{max-width:680px;margin:54px auto 0;background:rgba(201,150,61,0.07);border:1px solid var(--gold-deep);border-radius:16px;padding:38px 40px;display:flex;gap:24px;align-items:center;}
+  .guarantee .g-ic{flex-shrink:0;width:60px;height:60px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--gold-soft);}
+  .guarantee h3{font-family:'Cormorant Garamond',serif;font-size:25px;color:var(--ivory);margin-bottom:8px;}
+  .guarantee p{font-size:14.5px;color:var(--text-light);line-height:1.6;}
+  @media(max-width:560px){.guarantee{flex-direction:column;text-align:center;padding:30px 24px;}}
+
+  /* FAQ */
+  .faq-list{max-width:760px;margin:54px auto 0;}
+  .faq-item{border-bottom:1px solid var(--line-dark);}
+  .faq-item:first-child{border-top:1px solid var(--line-dark);}
+  .faq-q{display:flex;justify-content:space-between;align-items:center;gap:20px;cursor:pointer;padding:24px 4px;font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--midnight);user-select:none;transition:color .25s;}
+  .faq-q:hover{color:var(--terra);}
+  .faq-q .tog{flex-shrink:0;width:32px;height:32px;border-radius:50%;border:1px solid var(--gold-deep);display:grid;place-items:center;font-size:18px;color:var(--gold-deep);transition:all .35s;}
+  .faq-item.open .faq-q .tog{background:var(--gold);color:var(--midnight);transform:rotate(45deg);border-color:var(--gold);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .45s ease,padding .3s;color:var(--text-dark-soft);font-size:16px;line-height:1.7;}
+  .faq-item.open .faq-a{max-height:340px;padding:0 4px 26px;}
+
+  @media(max-width:600px){
+    section{padding:90px 0;}
+    .container{padding:0 20px;}
+    .gauge-card{padding:34px 22px;}
+    .hero-inner{padding:120px 20px 80px;}
+    .btn{padding:17px 32px;}
+    .case{flex:0 0 90%;}
+    .breathe-btn{right:14px;bottom:14px;width:56px;height:56px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<div class="sticky-cta" id="stickyCta">
+  <div class="sc-text"><strong>«Опора на себя»</strong> · <span class="sc-mute">осталось 5 из 12 мест</span></div>
+  <a href="#offer" class="btn btn-gold">Занять место <span class="arr"></span></a>
+</div>
+
+<!-- ═══════════ HERO ═══════════ -->
+<header class="hero" data-screen-label="01 Hero">
+  <a class="hero-composite" href="#offer" aria-label="Головой вы всё понимаете. Будем переучивать тело. Занять своё место">
+    <img src="images/hero_anna.png" alt="Телесно-эмоциональный практикум «Опора на себя» — головой вы всё понимаете, будем переучивать тело">
+  </a>
+  <div class="hero-mobile">
+    <img class="hm-photo" src="images/hero_anna.png" alt="Анна — ведущая практикума">
+    <div class="hero-mobile-text">
+      <div class="hk">Телесно-эмоциональный практикум</div>
+      <h1>Головой вы<br>всё понимаете.<br><span class="it">Будем переучивать тело.</span></h1>
+      <p>Для женщин, которые всё про себя поняли — но в реальной ситуации снова замолкают, соглашаются и выбирают не себя.</p>
+      <a href="#offer" class="btn btn-gold">Занять своё место <span class="arr"></span></a>
+      <div class="hm-start">Старт <b>15 июля</b> · осталось <b>8 мест</b></div>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════ ABOUT ANNA (2nd block) ═══════════ -->
+<section class="on-light" data-screen-label="02 Автор">
+  <div class="container">
+    <div class="eyebrow rev">Кто ведёт практикум</div>
+    <h2 class="title center rev" style="--d:60ms;max-width:880px;margin:0 auto;">«Я не буду учить вас жить.<br>Я помогу <em class="terra">вспомнить</em>, как это —<br>опираться на себя».</h2>
+    <div class="about-wrap" style="margin-top:54px;">
+      <div class="about-photo rev">
+        <img src="images/anna.jpg" alt="Анна — психолог, ведущая практикума">
+      </div>
+      <div class="rev" style="--d:120ms">
+        <div class="about-name">Анна</div>
+        <div class="about-role">Квантовый психолог · проводник многомерной трансформации</div>
+        <p>Я работаю на стыке классической доказательной психологии, телесного подхода и квантовой трансформации. Моя задача — не просто выслушать и «покопаться в боли», а помочь вам <strong>разобрать старые сценарии до атомов и собрать себя заново</strong> — в ресурсном, сильном, целостном состоянии.</p>
+        <div class="about-quote">«Вы не можете насильно спасти близких. Но вы можете стать домом для самой себя — и тогда мир вокруг перестраивается автоматически».</div>
+
+        <div class="facts-grid">
+          <div class="fact"><div class="ft">6+ лет</div><div class="fd">практики: сотни сценариев и бережное сопровождение через кризис</div></div>
+          <div class="fact"><div class="ft">2500+ часов</div><div class="fd">личной терапии и супервизии — я чиста и стабильна как проводник</div></div>
+          <div class="fact"><div class="ft">Интегративный метод</div><div class="fd">КПТ, тело, ЭОТ, квантовая терапия — ум, тело и эмоции одновременно</div></div>
+          <div class="fact"><div class="ft">Созависимость и выгорание</div><div class="fd">моя специализация — когда сильная женщина теряет себя в других</div></div>
+        </div>
+
+        <div class="edu" id="eduAcc">
+          <div class="edu-q"><span>Образование и сертификация</span><span class="et">+</span></div>
+          <div class="edu-a">
+            <ul>
+              <li><strong>Базовое образование:</strong> диплом практического психолога</li>
+              <li><strong>Телесно-ориентированная психотерапия</strong> (ТОП)</li>
+              <li><strong>Эмоционально-образная терапия</strong> (ЭОТ)</li>
+              <li><strong>Квантовая психология</strong> и работа с состоянием</li>
+              <li><strong>Транзактный анализ</strong> и работа со сценариями жизни</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ GAUGE ═══════════ -->
+<section class="on-dark" id="gauge" data-screen-label="03 Зажим">
+  <div class="container">
+    <div class="eyebrow rev">Микро-диагностика</div>
+    <h2 class="title center rev" style="--d:80ms">Где сейчас ваше тело?</h2>
+    <p class="lead center narrow rev" style="--d:160ms">Не голова — тело. Подвиньте ползунок туда, где вы ощущаете себя прямо сейчас. Честно.</p>
+
+    <div class="gauge-card rev" id="gaugeCard" style="--d:240ms">
+      <div class="gauge-labels">
+        <span>Я расслаблена<br>и доверяю миру</span>
+        <span>Я как сжатая<br>пружина</span>
+      </div>
+      <input type="range" min="1" max="10" value="5" class="gauge" id="gaugeRange">
+      <div class="gauge-val">
+        <div class="gauge-num"><span id="gaugeNum">5</span><small>/10</small></div>
+        <div class="gauge-feedback" id="gaugeFb"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ RECOGNITION ═══════════ -->
+<section class="on-dark" data-screen-label="03 Узнавание" style="padding-top:0;">
+  <div class="container">
+    <div class="eyebrow rev">Это про вас?</div>
+    <h2 class="title center rev" style="--d:80ms">Вы всё понимаете.<br>А тело делает <em class="gold">по-старому</em>.</h2>
+    <div class="pain-grid">
+      <div class="pain rev"><span class="q">“</span><p>Если я скажу правду — он обидится, и я не вынесу этого напряжения. Лучше промолчу.</p></div>
+      <div class="pain rev" style="--d:80ms"><span class="q">“</span><p>Я называю цену вполовину меньше — и потом ненавижу себя за то, что снова продешевила.</p></div>
+      <div class="pain rev" style="--d:160ms"><span class="q">“</span><p>Сначала все: дети, муж, мама, работа. Я — если останется время. Но его не остаётся.</p></div>
+      <div class="pain rev" style="--d:240ms"><span class="q">“</span><p>Меня спрашивают «чего ты хочешь?» — и я впадаю в ступор. Я не знаю ответа.</p></div>
+      <div class="pain rev" style="--d:320ms"><span class="q">“</span><p>Пост готов уже третий день. Но я не публикую. Кто я такая, чтобы об этом говорить?</p></div>
+      <div class="pain rev" style="--d:400ms"><span class="q">“</span><p>Я извинилась, хотя была права. Просто чтобы прекратить это невыносимое напряжение.</p></div>
+    </div>
+    <p class="lead center narrow rev" style="margin-top:50px;">Это не слабость характера. Понимание живёт в коре мозга, а выбор в стрессе делает древняя нервная система — она не читала ваших книг. <em class="gold">Её и будем переучивать.</em></p>
+  </div>
+</section>
+
+<!-- ═══════════ METHOD ═══════════ -->
+<section class="on-light" data-screen-label="04 Кому">
+  <div class="container">
+    <div class="eyebrow rev">Честно, до старта</div>
+    <h2 class="title center rev" style="--d:80ms">Это не для всех</h2>
+    <p class="lead center narrow rev" style="--d:160ms">Я хочу, чтобы вы пришли осознанно. Поэтому честно — кому практикум не подойдёт, а кому станет точкой опоры.</p>
+    <div class="nfy-grid">
+      <div class="nfy no rev">
+        <h3><span class="mark">✕</span> Не подойдёт, если вы</h3>
+        <ul>
+          <li>Ищете волшебную таблетку, которая всё изменит без вашего участия</li>
+          <li>Хотите «просто послушать теорию» и ничего не делать с телом</li>
+          <li>Не готовы выделить время на короткие ежедневные практики</li>
+          <li>Ждёте, что вас «починят», пока вы наблюдаете со стороны</li>
+        </ul>
+      </div>
+      <div class="nfy yes rev" style="--d:120ms">
+        <h3><span class="mark">✓</span> Это ваше место, если вы</h3>
+        <ul>
+          <li>Всё про себя понимаете умом — но в жизни снова выбираете не себя</li>
+          <li>Устали от бесконечного «надо» и потеряли контакт со своими желаниями</li>
+          <li>Готовы прожить новый опыт телом, а не только осознать его головой</li>
+          <li>Хотите быть в тёплом женском круге, где вас видят и держат</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ METHOD ═══════════ -->
+<section class="on-dark" id="method" data-screen-label="05 Метод">
+  <div class="container">
+    <div class="eyebrow rev">Как работает методика</div>
+    <h2 class="title center rev" style="--d:80ms">Внутри льда — <em class="gold">живой огонь</em></h2>
+    <p class="lead center narrow rev" style="--d:160ms;margin-bottom:54px;">Психика каменеет от страха, превращаясь в лёд. Знание не растапливает его. Растапливает — новый телесный опыт, прожитый в безопасности.</p>
+
+    <div class="method-bigquote rev">
+      <div class="bq-mark">“</div>
+      <div class="bq">Внутри тебя уже есть жизнь. Нужно только растопить защиту, которая когда-то <span class="gold">спасла</span>, а теперь держит в клетке.</div>
+    </div>
+
+    <div class="method-row">
+      <div class="m-img rev"><img src="images/trigger_4_ice.jpg" alt="Цветок-огонь внутри льда"></div>
+      <div class="rev" style="--d:120ms">
+        <h3 style="font-size:32px;color:var(--ivory);margin-bottom:8px;">От замороженности — к живости</h3>
+        <p style="color:var(--text-light);">Мы работаем не с мыслями, а с телом: дыхание, мышечные зажимы, реакция на стресс. Шаг за шагом нервная система получает новый опыт — «я выбрала себя, и это безопасно».</p>
+        <a href="#program" class="micro-cta">Посмотреть, как это устроено по неделям <span class="arr" style="width:8px;height:8px;border-color:currentColor;"></span></a>
+      </div>
+    </div>
+
+    <div class="method-row rev" style="margin-top:80px;">
+      <div class="group-format">
+        <div class="gf-row"><span class="gf-n">до 12</span><span class="gf-l">человек в группе — камерный круг, где видно каждую</span></div>
+        <div class="gf-row"><span class="gf-n">2×</span><span class="gf-l">живых Zoom-занятия каждую неделю</span></div>
+        <div class="gf-row"><span class="gf-n">чат</span><span class="gf-l">поддержки между встречами — вы не остаётесь одна</span></div>
+        <div class="gf-row"><span class="gf-n">лично</span><span class="gf-l">Анна отвечает сама, а не ассистенты</span></div>
+      </div>
+      <div>
+        <h3 style="font-size:32px;color:var(--ivory);margin-bottom:8px;">Группа — это не аудитория.<br>Это ваша первая безопасная среда</h3>
+        <p class="m-quote">«Пока вы не можете удержать себя сами — вас держим мы».</p>
+        <p style="color:var(--text-light);">Здесь учатся не «слушать лекции», а проживать новый опыт рядом с теми, кто проходит то же самое. Опора снаружи, на которой вырастает опора внутри.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ PROGRAM ═══════════ -->
+<section class="on-light" id="program" data-screen-label="05 Программа">
+  <div class="container">
+    <div class="eyebrow rev">Программа · 4 недели</div>
+    <h2 class="title center rev" style="--d:80ms">Ваш путь к опоре</h2>
+    <p class="lead center narrow rev" style="--d:160ms">Каждую неделю — конкретная зона и телесная практика. Переверните карточку, чтобы увидеть теневой страх, который мы уберём.</p>
+
+    <div class="weeks">
+      <div class="week-card rev" tabindex="0">
+        <div class="week-inner">
+          <div class="week-face week-front">
+            <div class="week-no">Неделя 01 · Опора</div>
+            <h3>Кто я без ролей</h3>
+            <p>Пирамида приоритетов: вы обнаруживаете, на каком месте в собственной жизни находитесь. Возвращаем контакт с телом и его сигналами.</p>
+            <div class="week-result">После этой недели вы впервые почувствуете себя в собственной жизни на первом месте, а не последнем.</div>
+            <span class="week-flip-hint"><span class="ic">+</span> Заглянуть в тень недели</span>
+          </div>
+          <div class="week-face week-back">
+            <div class="shadow-label">Теневой страх</div>
+            <div class="shadow-fear">«Страх обнаружить, что моя жизнь — это вообще не моя жизнь».</div>
+            <div class="back-foot">Мы встречаемся с этим страхом мягко и в безопасности — и он перестаёт управлять вами.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="week-card rev" style="--d:100ms" tabindex="0">
+        <div class="week-inner">
+          <div class="week-face week-front">
+            <div class="week-no">Неделя 02 · Сброс балласта</div>
+            <h3>Разжать кулак</h3>
+            <p>«Психологический развод» с чужими ожиданиями и ролью спасателя. Техника снятия ограничений — тело впервые за годы расслабляет плечи.</p>
+            <div class="week-result">После этой недели вы впервые почувствуете, что ваше «нет» — это не предательство.</div>
+            <span class="week-flip-hint"><span class="ic">+</span> Заглянуть в тень недели</span>
+          </div>
+          <div class="week-face week-back">
+            <div class="shadow-label">Теневой страх</div>
+            <div class="shadow-fear">«Страх оказаться плохой, если перестать всех спасать».</div>
+            <div class="back-foot">Учимся отпускать чужой груз — без вины и без ощущения предательства.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="week-card rev" style="--d:200ms" tabindex="0">
+        <div class="week-inner">
+          <div class="week-face week-front">
+            <div class="week-no">Неделя 03 · Корни</div>
+            <h3>Право быть собой</h3>
+            <p>Трансформация опыта: находим воспоминание, где тело решило «чтобы любили — надо быть удобной». Перезаписываем этот сценарий.</p>
+            <div class="week-result">После этой недели вы разрешите себе быть живой, а не удобной — и увидите, что вас не разлюбили.</div>
+            <span class="week-flip-hint"><span class="ic">+</span> Заглянуть в тень недели</span>
+          </div>
+          <div class="week-face week-back">
+            <div class="shadow-label">Теневой страх</div>
+            <div class="shadow-fear">«Страх, что без роли "хорошей девочки" меня никто не будет любить».</div>
+            <div class="back-foot">Даём нервной системе новый опыт: меня принимают живой, а не удобной.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="week-card rev" style="--d:300ms" tabindex="0">
+        <div class="week-inner">
+          <div class="week-face week-front">
+            <div class="week-no">Неделя 04 · Крылья</div>
+            <h3>Голос, деньги, проявление</h3>
+            <p>Поведенческие эксперименты: закрепляем навык внутренней опоры без оглядки на чужое мнение. Отрабатываем на практике, как ставить свои интересы в приоритет: называть цену вслух, обозначать потребности, проявляться. Сначала в безопасности группы — потом в жизни.</p>
+            <div class="week-result">После этой недели вы назовёте свою цену и попросите о своём — без дрожи и желания извиниться.</div>
+            <span class="week-flip-hint"><span class="ic">+</span> Заглянуть в тень недели</span>
+          </div>
+          <div class="week-face week-back">
+            <div class="shadow-label">Теневой страх</div>
+            <div class="shadow-fear">«Страх, что мой успех и мой голос разрушат мои отношения».</div>
+            <div class="back-foot">Тело получает доказательство: «Я проявилась — и мир не рухнул. Я в порядке».</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="weeks-progress rev">
+      <span class="wp-dot"></span><span class="wp-line"></span><span class="wp-dot"></span><span class="wp-line"></span><span class="wp-dot"></span><span class="wp-line"></span><span class="wp-dot"></span>
+    </div>
+    <div class="weeks-ends rev"><span>Неделя 1 · кто я без ролей</span><span>Неделя 4 · голос и опора</span></div>
+  </div>
+</section>
+<section class="on-sage" data-screen-label="06 Кейсы">
+  <div class="container">
+    <div class="eyebrow rev">Реальные истории</div>
+    <h2 class="title center rev" style="--d:80ms">Они тоже думали, что это<br>просто <em class="terra">слабость характера</em></h2>
+    <p class="lead center narrow rev" style="--d:160ms">Не отзывы, а механика изменений: за счёт чего именно произошёл сдвиг. Листайте →</p>
+  </div>
+  <div class="container" style="max-width:1180px;">
+    <div class="cases-track" id="casesTrack">
+
+      <article class="case">
+        <div class="case-who">Марина, 34 · Маркетолог · Москва</div>
+        <div class="case-before"><div class="case-stage">До</div><p>«Я работала на трёх работах и не могла сказать "нет" ни одному клиенту. Когда муж спрашивал, как я, — отвечала "нормально" и шла мыть посуду. Я не знала, что я чувствую».</p></div>
+        <div class="case-mech"><div class="case-stage">За счёт чего изменилось</div><p>На 1-й неделе <strong>Пирамида приоритетов</strong> показала: Марина — на 6-м месте, после работы, клиентов, мужа, родителей и кота. На 3-й неделе через <strong>Трансформацию опыта</strong> проработала детское «меня хвалили, только когда я полезная». Паттерн начал рассыпаться.</p></div>
+        <div class="case-after"><div class="case-stage">После</div><p class="after-q">«Я впервые за пять лет отказала клиенту. И не умерла. Муж обнял меня. Я поняла, что всё это время сама не давала себе быть живой».</p>
+          <div class="case-results"><div class="r">Подняла средний чек в 1,8 раза, сократив клиентов на 30%</div><div class="r">Перестала работать после 20:00, начала спать 7–8 часов</div><div class="r">Записалась на рисование — «просто потому что хочу»</div></div></div>
+      </article>
+
+      <article class="case">
+        <div class="case-who">Ольга, 41 · Предприниматель · Казань</div>
+        <div class="case-before"><div class="case-stage">До</div><p>«Каждый раз, называя цену, я чувствовала, как перехватывает горло. Говорила вполовину меньше — и ненавидела себя. Думала: это просто слабость характера».</p></div>
+        <div class="case-mech"><div class="case-stage">За счёт чего изменилось</div><p>Диагностика: нервная система застряла в режиме <strong>«выживание»</strong> несмотря на успех. Через <strong>Трансформацию опыта</strong> проработали момент, где в 9 лет отец сказал «не зазнавайся». Тело запомнило: «успех = опасность». Это и блокировало голос.</p></div>
+        <div class="case-after"><div class="case-stage">После</div><p class="after-q">«Я назвала сумму вдвое больше обычной. Голос не дрогнул. Они согласились. Я вышла и заплакала — от облегчения».</p>
+          <div class="case-results"><div class="r">Средний чек вырос в 2,3 раза за 3 месяца</div><div class="r">Панические атаки перед переговорами прекратились</div><div class="r">Наняла первого сотрудника, начала вести блог</div></div></div>
+      </article>
+
+      <article class="case">
+        <div class="case-who">Наташа, 29 · Дизайнер · Минск</div>
+        <div class="case-before"><div class="case-stage">До</div><p>«Если парень не отвечал два часа — я уже придумывала, что он меня разлюбил. Я делала всё, чтобы он был доволен, и забыла, что нравится мне самой».</p></div>
+        <div class="case-mech"><div class="case-stage">За счёт чего изменилось</div><p>Через <strong>«Психологический развод»</strong> осознала созависимость с образом «той, которую любят». Через работу с ролями сняла роль «маленькой девочки, которой нужно разрешение». Тело получило опыт: «я существую, даже когда на меня не смотрят».</p></div>
+        <div class="case-after"><div class="case-stage">После</div><p class="after-q">«Я сидела одна, смотрела любимый фильм — и мне было хорошо. Без тревоги. Впервые одиночество было уютным. Я оказалась дома. В себе».</p>
+          <div class="case-results"><div class="r">Впервые озвучила партнёру потребности — стало глубже</div><div class="r">Подняла ставки на фрилансе на 60%</div><div class="r">Пошла на танцы — «моё тело этого хотело»</div></div></div>
+      </article>
+
+      <article class="case">
+        <div class="case-who">Светлана, 47 · Врач · Екатеринбург</div>
+        <div class="case-before"><div class="case-stage">До</div><p>«Я 20 лет спасала всех. Пока не проснулась и не смогла встать — не физически, просто не было смысла. "У вас выгорание". Я: "Я сильная". Он: "Именно поэтому"».</p></div>
+        <div class="case-mech"><div class="case-stage">За счёт чего изменилось</div><p>В пирамиде приоритетов Светланы <strong>не было вообще</strong> — только функция для других. <strong>«Развод» с ролью Спасателя</strong> стал самым тяжёлым упражнением. Проработали установку «если ты не нужна — тебя не любят».</p></div>
+        <div class="case-after"><div class="case-stage">После</div><p class="after-q">«Дочь сказала: "Мама, ты изменилась". Я ответила: "Да. Я наконец появилась"».</p>
+          <div class="case-results"><div class="r">Перешла на частную практику, выросла в доходе</div><div class="r">Впервые за 15 лет взяла отпуск без ноутбука</div><div class="r">Начала вести дневник — для себя</div></div></div>
+      </article>
+
+    </div>
+    <p class="cases-hint">← листайте истории →</p>
+  </div>
+</section>
+
+<!-- ═══════════ RESULTS ═══════════ -->
+<section class="on-dark" data-screen-label="07 Результаты">
+  <div class="container">
+    <div class="eyebrow rev">Что вы получите</div>
+    <h2 class="title center rev" style="--d:80ms"><em class="gold">Корни</em> и <em class="gold">крылья</em></h2>
+    <p class="lead center narrow rev" style="--d:160ms;margin-bottom:20px;">«Опора — это не жёсткость. Это корни, которые позволяют ветвям качаться в шторм, не ломаясь».</p>
+    <div class="rw-wrap">
+      <div class="rw-img rev"><img src="images/trigger_5_roots_wings.jpg" alt="Дерево с корнями и кроной"></div>
+      <ul class="rw-list rev" style="--d:120ms">
+        <li class="primary"><span class="ic">★</span><span><strong>Главное — опора в теле, а не в голове.</strong> Вы перестаёте «понимать умом» и начинаете чувствовать устойчивость физически — и именно она держит всё остальное.</span></li>
+        <li><span class="ic">✓</span><span><strong>Способность сказать «нет»</strong> — и выдержать чужое недовольство, не разрушаясь.</span></li>
+        <li><span class="ic">✓</span><span><strong>Голос и цена.</strong> Называть свою стоимость без дрожи в горле и желания извиниться.</span></li>
+        <li><span class="ic">✓</span><span><strong>Контакт с желаниями.</strong> Вы снова знаете, чего хотите именно вы — а не «чтобы все были довольны».</span></li>
+        <li><span class="ic">✓</span><span><strong>Тихая внутренняя безопасность.</strong> Когда одиночество перестаёт пугать и становится домом.</span></li>
+      </ul>
+    </div>
+    <div class="center rw-cta rev"><a href="#offer" class="btn btn-gold">Занять своё место <span class="arr"></span></a></div>
+  </div>
+</section>
+
+<!-- ═══════════ FORMAT + FAQ ═══════════ -->
+<section class="on-light" data-screen-label="09 Формат и вопросы">
+  <div class="container">
+    <div class="eyebrow rev">Формат практикума</div>
+    <h2 class="title center rev" style="--d:80ms">Как всё устроено</h2>
+
+    <div class="fmt-grid">
+      <div class="fmt-cell rev"><div class="fn">4</div><div class="fl">недели глубокой работы с нервной системой</div></div>
+      <div class="fmt-cell rev" style="--d:80ms"><div class="fn">2×</div><div class="fl">живые встречи в Zoom каждую неделю</div></div>
+      <div class="fmt-cell rev" style="--d:160ms"><div class="fn">12</div><div class="fl">мест в группе — камерный круг, все на виду</div></div>
+      <div class="fmt-cell rev" style="--d:240ms"><div class="fn">15<span style="font-size:20px;">мин</span></div><div class="fl">короткие телесные практики между встречами</div></div>
+    </div>
+
+
+    <div class="eyebrow rev" style="margin-top:90px;">Частые вопросы</div>
+    <h2 class="title center rev" style="--d:80ms">Сомневаетесь? Это нормально</h2>
+    <div class="faq-list">
+      <div class="faq-item rev"><div class="faq-q"><span>А если я интроверт и боюсь групп?</span><span class="tog">+</span></div><div class="faq-a">Группа камерная — до 12 человек, и никто никого не заставляет говорить. Вы можете быть ровно настолько активны, насколько готовы. Многие интроверты отмечают, что именно здесь впервые почувствовали себя в безопасности — потому что пространство держится бережно.</div></div>
+      <div class="faq-item rev"><div class="faq-q"><span>Нужно ли включать камеру?</span><span class="tog">+</span></div><div class="faq-a">Желательно — телесная работа идёт глубже, когда мы видим друг друга. Но это не жёсткое требование: если в какой-то момент вам нужно побыть с выключенной камерой, это нормально и безопасно.</div></div>
+      <div class="faq-item rev"><div class="faq-q"><span>Что если я пропущу встречу?</span><span class="tog">+</span></div><div class="faq-a">Все встречи и практики остаются у вас в записи навсегда. Вы сможете пройти материал в своём темпе и вернуться к нему в любой момент после практикума.</div></div>
+      <div class="faq-item rev"><div class="faq-q"><span>Чем это отличается от обычной психотерапии?</span><span class="tog">+</span></div><div class="faq-a">Классическая терапия часто работает через осознание и разговор. Здесь мы добавляем телесный уровень: тренируем нервную систему получать новый опыт, а не только понимать его. Это не замена индивидуальной терапии, а мощное дополнение — особенно когда «головой понимаю, а сделать не могу».</div></div>
+      <div class="faq-item rev"><div class="faq-q"><span>У меня нет времени на ещё один курс</span><span class="tog">+</span></div><div class="faq-a">Времени нет как раз потому, что нет опоры — вы тратите силы на то, чтобы быть удобной для всех. Практики короткие (10–15 минут), а фундамент, который вы соберёте за 4 недели, экономит месяцы и годы.</div></div>
+      <div class="faq-item rev"><div class="faq-q"><span>А вдруг мне не поможет?</span><span class="tog">+</span></div><div class="faq-a">Поэтому есть спокойная гарантия: после первой недели вы возвращаете предоплату, если поймёте, что формат не ваш. Вы ничем не рискуете, кроме шанса наконец почувствовать опору.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ OFFER ═══════════ -->
+<section class="offer" id="offer" data-screen-label="09 Тарифы">
+  <div class="container">
+    <div class="eyebrow rev">Ваше место уже ждёт</div>
+    <h2 class="title center rev" style="--d:80ms;color:var(--ivory);">Займите своё место<br>в следующем потоке</h2>
+
+    <div class="throne-img rev" style="--d:160ms"><img src="images/trigger_7_throne.jpg" alt="Трон в луче света — ваше место"></div>
+
+    <div class="rev">
+      <div class="countdown" id="countdown">
+        <div class="cd-cell"><div class="cd-num" id="cdD">--</div><div class="cd-lbl">дней</div></div>
+        <div class="cd-cell"><div class="cd-num" id="cdH">--</div><div class="cd-lbl">часов</div></div>
+        <div class="cd-cell"><div class="cd-num" id="cdM">--</div><div class="cd-lbl">минут</div></div>
+        <div class="cd-cell"><div class="cd-num" id="cdS">--</div><div class="cd-lbl">секунд</div></div>
+      </div>
+      <div class="cd-start" id="cdStart">до старта потока</div>
+    </div>
+
+    <div class="seats rev">
+      <div class="dots">
+        <span class="d taken"></span><span class="d taken"></span><span class="d taken"></span><span class="d taken"></span><span class="d taken"></span><span class="d taken"></span><span class="d taken"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span>
+      </div>
+      <div class="txt"><strong>7 из 12 мест занято.</strong> Камерный формат — каждая участница на виду и в поддержке.</div>
+    </div>
+
+    <div class="offer-card rev">
+      <div class="oc-head">
+        <h3>Практикум «Опора на себя»</h3>
+        <p class="oc-sub">4 недели · камерная группа · все техники и практики</p>
+      </div>
+
+      <div class="oc-price-row">
+        <div class="oc-price">
+          <span class="oc-old" id="ocOld">35 000 ₽</span>
+          <span class="oc-now"><span id="ocNow">35 000</span> ₽</span>
+        </div>
+        <div class="oc-badge" id="ocBadge">— 15 000 ₽ по коду из Zoom</div>
+      </div>
+
+      <ul class="oc-list">
+        <li>4 недели телесно-эмоциональной работы с нервной системой</li>
+        <li>Все техники, практики и материалы — остаются с вами навсегда</li>
+        <li>Камерная группа до 12 человек и поддержка в чате</li>
+        <li>Разбор вашей ведущей теневой зоны</li>
+      </ul>
+
+      <div class="oc-code">
+        <div class="oc-code-label">Получили кодовое слово на практикуме в Zoom? Введите — и цена изменится</div>
+        <div class="oc-code-row">
+          <input type="text" id="codeInput" placeholder="кодовое слово" autocomplete="off">
+          <button type="button" class="btn btn-ghost oc-code-btn" id="codeBtn">Применить</button>
+        </div>
+        <div class="oc-code-msg" id="codeMsg"></div>
+      </div>
+
+      <div class="oc-cta">
+        <a href="https://t.me/tribute/app?startapp=o5MHkdnn6D5L" target="_blank" rel="noopener" class="btn btn-gold" id="bookBtn">
+          <span id="bookLabel">Забронировать место · предоплата 5 000 ₽</span> <span class="arr"></span>
+        </a>
+        <div class="oc-cta-fine" id="bookFine">Бронь для участников Zoom · предоплата 5 000 ₽ из стоимости 35 000 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FINAL ═══════════ -->
+<section class="on-dark" data-screen-label="10 Финал">
+  <div class="container">
+    <div class="final-card rev">
+      <h2>Вы уже всё поняли.<br><span class="it">Пора прожить это телом.</span></h2>
+      <p>Знание не изменит жизнь, если в момент выбора вы снова остаётесь не на своей стороне. Дайте своей нервной системе новый опыт — в безопасности, рядом с теми, кто держит пространство.</p>
+      <a href="https://t.me/tribute/app?startapp=o5MHkdnn6D5L" target="_blank" rel="noopener" class="btn btn-gold">Занять своё место в потоке <span class="arr"></span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  ✦ «Опора на себя» · телесно-эмоциональный практикум · Анна ✦<br>
+  <span style="opacity:0.6;">Не является медицинской услугой. Инструмент психологической поддержки.</span>
+</footer>
+
+<!-- breathe -->
+<button class="breathe-btn" id="breatheBtn">сделать<br>выдох</button>
+<div class="breathe-overlay" id="breatheOverlay">
+  <button class="breathe-close" id="breatheClose">✕</button>
+  <div class="breathe-circle" id="breatheCircle">дыши</div>
+  <div class="breathe-text" id="breatheText">Просто выдохни. Ты в безопасности.</div>
+</div>
+
+<script>
+  // ── gauge ──
+  const range=document.getElementById('gaugeRange'),num=document.getElementById('gaugeNum'),fb=document.getElementById('gaugeFb'),card=document.getElementById('gaugeCard');
+  const msgs={
+    low:'Вы умеете восстанавливаться. Но точно ли это про каждую сферу вашей жизни?',
+    mid:'Тело уже подаёт сигналы: зажим в плечах, поверхностное дыхание. Вы часто выбираете не себя.',
+    high:'Критическое напряжение. Вы живёте из режима «надо выжить». Нервная система — на пределе.'
+  };
+  function paint(){
+    const v=+range.value;num.textContent=v;
+    let m,bg;
+    if(v<=3){m=msgs.low;bg='linear-gradient(165deg,#2a3a30,#1f2b25)';}
+    else if(v<=7){m=msgs.mid;bg='linear-gradient(165deg,#2e2a3a,#222740)';}
+    else{m=msgs.high;bg='linear-gradient(165deg,#3a2630,#2a1e26)';}
+    fb.style.opacity=0;
+    setTimeout(()=>{fb.textContent=m;fb.style.opacity=1;},180);
+    card.style.background=bg;
+  }
+  range.addEventListener('input',paint);paint();
+
+  // ── flip cards ──
+  document.querySelectorAll('.week-card').forEach(c=>{
+    const flip=()=>c.classList.toggle('flipped');
+    c.addEventListener('click',flip);
+    c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip();}});
+  });
+
+  // ── breathe ──
+  const bBtn=document.getElementById('breatheBtn'),bOv=document.getElementById('breatheOverlay'),bClose=document.getElementById('breatheClose'),bCircle=document.getElementById('breatheCircle'),bText=document.getElementById('breatheText');
+  let bTimer=null,actx=null,bNoise=null,bGain=null,bFilter=null,bLfo=null;
+  function startSound(){
+    try{
+      actx=actx||new (window.AudioContext||window.webkitAudioContext)();
+      if(actx.state==='suspended')actx.resume();
+      const len=actx.sampleRate*2,buf=actx.createBuffer(1,len,actx.sampleRate),dt=buf.getChannelData(0);
+      for(let i=0;i<len;i++)dt[i]=(Math.random()*2-1)*0.5;
+      bNoise=actx.createBufferSource();bNoise.buffer=buf;bNoise.loop=true;
+      bFilter=actx.createBiquadFilter();bFilter.type='lowpass';bFilter.frequency.value=520;bFilter.Q.value=0.6;
+      bGain=actx.createGain();bGain.gain.value=0.0;
+      bLfo=actx.createOscillator();bLfo.frequency.value=1/12;const lg=actx.createGain();lg.gain.value=0.05;
+      bLfo.connect(lg);lg.connect(bGain.gain);
+      bNoise.connect(bFilter);bFilter.connect(bGain);bGain.connect(actx.destination);
+      bNoise.start();bLfo.start();
+      bGain.gain.setTargetAtTime(0.08,actx.currentTime,1.2);
+    }catch(e){}
+  }
+  function stopSound(){try{if(bGain&&actx){bGain.gain.setTargetAtTime(0,actx.currentTime,0.4);}setTimeout(()=>{try{bNoise&&bNoise.stop();bLfo&&bLfo.stop();}catch(e){}},600);}catch(e){}}
+  function openBreathe(){
+    bOv.classList.add('show');bCircle.classList.add('run');startSound();
+    const phases=['Вдох…','Задержи…','Выдох…'];let i=0;
+    bText.textContent='Вдох…';
+    bTimer=setInterval(()=>{i=(i+1)%3;bText.textContent=phases[i];},4000);
+  }
+  function closeBreathe(){bOv.classList.remove('show');bCircle.classList.remove('run');if(bTimer)clearInterval(bTimer);stopSound();bText.textContent='Просто выдохни. Ты в безопасности.';}
+  bBtn.addEventListener('click',openBreathe);
+  bClose.addEventListener('click',closeBreathe);
+  bOv.addEventListener('click',e=>{if(e.target===bOv)closeBreathe();});
+
+  // ── code word ──
+  (function(){
+    const inp=document.getElementById('codeInput'),btn=document.getElementById('codeBtn'),msg=document.getElementById('codeMsg');
+    const now=document.getElementById('ocNow'),old=document.getElementById('ocOld'),badge=document.getElementById('ocBadge');
+    const bookLabel=document.getElementById('bookLabel'),bookFine=document.getElementById('bookFine');
+    let applied=false;
+    function animatePrice(from,to){
+      const dur=900,t0=performance.now();
+      function step(t){
+        const p=Math.min(1,(t-t0)/dur);
+        const e=1-Math.pow(1-p,3);
+        const v=Math.round((from+(to-from)*e)/100)*100;
+        now.textContent=v.toLocaleString('ru-RU');
+        if(p<1)requestAnimationFrame(step);else now.textContent=to.toLocaleString('ru-RU');
+      }
+      requestAnimationFrame(step);
+    }
+    function apply(){
+      if(applied)return;
+      const v=(inp.value||'').trim().toLowerCase();
+      const codes={'крылья':20000,'опора':25000};
+      if(codes[v]!==undefined){
+        applied=true;
+        const target=codes[v];
+        old.classList.add('show');badge.classList.remove('hide');
+        animatePrice(35000,target);
+        const t=target.toLocaleString('ru-RU');
+        msg.textContent='Промокод принят! Стоимость участия — '+t+' ₽.';msg.className='oc-code-msg ok';
+        badge.textContent='Цена по промокоду';
+        bookLabel.textContent='Забронировать · предоплата 5 000 ₽';
+        bookFine.textContent='Стоимость участия '+t+' ₽. Предоплата 5 000 ₽ закрепляет место, остальное — до старта потока.';
+      }else{
+        msg.textContent='Такого промокода нет. Проверьте написание.';msg.className='oc-code-msg no';
+      }
+    }
+    btn.addEventListener('click',apply);
+    inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();apply();}});
+  })();
+
+  // ── reveal ──
+  const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12,rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+
+  // ── smooth anchors ──
+  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length>1){const t=document.querySelector(id);if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}}}));
+
+  // ── scroll progress + sticky CTA + parallax ──
+  const prog=document.getElementById('progress'),sticky=document.getElementById('stickyCta'),offerSec=document.getElementById('offer'),heroBg=document.querySelector('.hero-bg img');
+  function onScroll(){
+    const st=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
+    prog.style.width=(h>0?(st/h*100):0)+'%';
+    // sticky appears after hero, hides over offer & footer
+    const offerTop=offerSec.getBoundingClientRect().top;
+    if(st>window.innerHeight*0.9 && offerTop>window.innerHeight*0.4){sticky.classList.add('show');}
+    else{sticky.classList.remove('show');}
+    if(heroBg && st<window.innerHeight){heroBg.style.transform='translateY('+(st*0.18)+'px) scale(1.05)';}
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // ── FAQ ──
+  document.querySelectorAll('.faq-item').forEach(it=>{
+    it.querySelector('.faq-q').addEventListener('click',()=>{
+      const open=it.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+      if(!open)it.classList.add('open');
+    });
+  });
+
+  // ── countdown (next Monday 19:00, or rolling 11 days) ──
+  (function(){
+    const d=document.getElementById('cdD'),h=document.getElementById('cdH'),m=document.getElementById('cdM'),s=document.getElementById('cdS'),start=document.getElementById('cdStart');
+    let target=new Date();target.setDate(target.getDate()+11);target.setHours(19,0,0,0);
+    function tick(){
+      const now=new Date(),diff=target-now;
+      if(diff<=0){start.textContent='Поток стартует совсем скоро';d.textContent=h.textContent=m.textContent=s.textContent='0';return;}
+      const dd=Math.floor(diff/86400000),hh=Math.floor(diff%86400000/3600000),mm=Math.floor(diff%3600000/60000),ss=Math.floor(diff%60000/1000);
+      d.textContent=dd;h.textContent=String(hh).padStart(2,'0');m.textContent=String(mm).padStart(2,'0');s.textContent=String(ss).padStart(2,'0');
+    }
+    tick();setInterval(tick,1000);
+  })();
+
+</script>
+</body>
+</html>
