@@ -413,13 +413,81 @@
   .faq-item.open .faq-a{max-height:340px;padding:0 4px 26px;}
 
   @media(max-width:600px){
-    section{padding:90px 0;}
-    .container{padding:0 20px;}
-    .gauge-card{padding:34px 22px;}
+    section{padding:78px 0;}
+    .container{padding:0 18px;}
+    .narrow{padding:0;}
+    h2.title{font-size:clamp(28px,8.5vw,40px);}
+    .eyebrow{font-size:10px;letter-spacing:0.26em;}
+    .lead{font-size:16.5px;}
+    .gauge-card{padding:30px 18px;}
+    .gauge-num{font-size:52px;}
+    .gauge-feedback{font-size:19px;}
+    .gauge-labels{font-size:10px;}
     .hero-inner{padding:120px 20px 80px;}
-    .btn{padding:17px 32px;}
-    .case{flex:0 0 90%;}
-    .breathe-btn{right:14px;bottom:14px;width:56px;height:56px;}
+    .btn{padding:16px 26px;font-size:12px;letter-spacing:0.14em;}
+    .case{flex:0 0 88%;}
+    .breathe-btn{right:14px;bottom:90px;width:54px;height:54px;}
+    /* pains */
+    .pain{padding:20px 22px;gap:14px;}
+    .pain p{font-size:17px;}
+    /* method quote */
+    .m-quote{font-size:21px;padding-left:16px;}
+    .method-row h3{font-size:26px !important;}
+    /* program flip cards */
+    .week-card{height:auto;min-height:380px;perspective:none;}
+    .week-inner{transition:none;transform:none !important;position:relative;}
+    .week-card.flipped .week-inner{transform:none;}
+    .week-face{position:relative;backface-visibility:visible;-webkit-backface-visibility:visible;inset:auto;}
+    .week-back{transform:none;margin-top:10px;}
+    .week-front{border-bottom-left-radius:0;border-bottom-right-radius:0;}
+    .week-back{border-top-left-radius:0;border-top-right-radius:0;}
+    .week-flip-hint{display:none !important;}
+    .week-front h3{font-size:25px;}
+    .week-back .shadow-fear{font-size:22px;}
+    /* cases */
+    .case-before p,.case-after .after-q{font-size:18px;}
+    .case-who{padding:18px 24px;font-size:11px;}
+    .case-before,.case-after,.case-mech{padding:26px 24px;}
+    /* roots wings */
+    .rw-list li{font-size:15.5px;}
+    /* about */
+    .about-name{font-size:34px;}
+    .about-quote{font-size:19px;}
+    .about-creds .n{font-size:32px;}
+    /* offer */
+    .offer-card{padding:32px 20px;}
+    .oc-now{font-size:44px;}
+    .oc-head h3{font-size:26px;}
+    .oc-price-row{gap:12px;}
+    /* countdown */
+    .countdown{gap:8px;}
+    .cd-cell{min-width:0;flex:1;padding:14px 8px;}
+    .cd-num{font-size:32px;}
+    .cd-lbl{font-size:8px;letter-spacing:0.1em;}
+    /* format */
+    .fmt-cell{padding:26px 16px;}
+    .fmt-cell .fn{font-size:32px;}
+    /* faq */
+    .faq-q{font-size:19px;padding:20px 2px;gap:14px;}
+    .faq-q .tog{width:28px;height:28px;font-size:16px;}
+    .faq-item.open .faq-a{max-height:520px;}
+    /* seats */
+    .seats{flex-direction:column;gap:12px;padding:18px 20px;text-align:center;}
+    /* final */
+    .final-card{padding:46px 24px;}
+    /* not for you */
+    .nfy{padding:28px 24px;}
+    .nfy h3{font-size:23px;}
+    .nfy ul li{font-size:14.5px;}
+    /* throne */
+    .throne-img{max-width:240px;}
+  }
+  @media(max-width:380px){
+    h2.title{font-size:26px;}
+    .hero-mobile-text h1{font-size:34px;}
+    .cd-num{font-size:26px;}
+    .oc-now{font-size:38px;}
+    .btn{padding:15px 20px;}
   }
 </style>
 </head>
