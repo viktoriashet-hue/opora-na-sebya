@@ -84,40 +84,57 @@
   .btn .arr{width:9px;height:9px;border-right:1.5px solid currentColor;border-top:1.5px solid currentColor;transform:rotate(45deg);transition:transform .3s;}
   .btn:hover .arr{transform:rotate(45deg) translate(3px,-3px);}
 
-  /* ───── HERO ───── */
-  .hero{position:relative;background:var(--midnight);overflow:hidden;}
-  .hero-composite{display:block;width:100%;}
-  .hero-composite img{width:100%;height:auto;display:block;}
-  .hero-mobile{display:none;}
-  .hero-bg{position:absolute;inset:0;z-index:0;}
-  .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 60%;}
-  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(26,30,46,0.82) 0%,rgba(26,30,46,0.35) 42%,rgba(26,30,46,0.55) 100%);}
-  .hero-inner{position:relative;z-index:3;max-width:1080px;margin:0 auto;padding:130px 32px 80px;width:100%;text-align:center;}
-  .hero-kicker{font-family:'Montserrat',sans-serif;font-size:12px;letter-spacing:0.4em;text-transform:uppercase;color:var(--gold);margin-bottom:30px;}
-  .hero h1{font-size:clamp(40px,6.4vw,84px);font-weight:500;line-height:1.0;color:var(--ivory);letter-spacing:-0.01em;margin-bottom:16px;text-shadow:0 4px 40px rgba(0,0,0,0.4);}
-  .hero h1 .it{font-style:italic;color:var(--gold-soft);}
-  .hero-sub{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,32px);font-style:italic;color:var(--ivory);max-width:760px;margin:0 auto 20px;line-height:1.3;text-shadow:0 2px 24px rgba(0,0,0,0.5);}
-  .hero-desc{font-size:17px;color:var(--text-light);max-width:560px;margin:0 auto 42px;}
-  .hero-cta{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;}
-  /* lighthouse beacon flicker */
-  .beacon{position:absolute;top:24%;right:14%;width:10px;height:10px;border-radius:50%;background:var(--gold-soft);z-index:2;box-shadow:0 0 20px 6px rgba(224,183,101,0.7);animation:flicker 4s ease-in-out infinite;}
+  /* ───── HERO (redesigned, fully responsive) ───── */
+  .hero{position:relative;min-height:100vh;background:var(--midnight);overflow:hidden;display:flex;}
+  .hero-photo{position:absolute;inset:0;z-index:0;}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:74% center;display:block;}
+  .hero-veil{position:absolute;inset:0;z-index:1;background:linear-gradient(105deg,rgba(26,30,46,0.95) 0%,rgba(26,30,46,0.82) 24%,rgba(26,30,46,0.4) 46%,rgba(26,30,46,0.08) 66%,rgba(26,30,46,0) 84%),linear-gradient(to top,rgba(26,30,46,0.9) 0%,rgba(26,30,46,0.45) 22%,rgba(26,30,46,0) 50%);}
+  .hero-content{position:relative;z-index:3;width:100%;max-width:1080px;margin:0 auto;padding:120px 32px 78px;display:flex;flex-direction:column;justify-content:flex-end;min-height:100vh;}
+  .hero-inner{max-width:540px;}
+  .hk{font-family:'Montserrat',sans-serif;font-size:12px;letter-spacing:0.34em;text-transform:uppercase;color:var(--gold);margin-bottom:26px;display:flex;align-items:center;gap:14px;}
+  .hk::before{content:"";width:34px;height:1px;background:var(--gold);opacity:0.7;}
+  h1.hero-h{font-family:'Cormorant Garamond',serif;font-size:clamp(31px,3.9vw,54px);font-weight:500;line-height:1.08;color:var(--ivory);letter-spacing:-0.005em;margin-bottom:18px;text-shadow:0 4px 40px rgba(0,0,0,0.5);} rgba(0,0,0,0.45);}
+  h1.hero-h .it{font-style:italic;color:var(--gold-soft);}
+  /* cinematic hero entrance */
+  @keyframes heroRise{from{opacity:0;transform:translateY(22px);filter:blur(4px);}to{opacity:1;transform:translateY(0);filter:blur(0);}}
+  .hero-anim .hk{opacity:0;animation:heroRise .9s cubic-bezier(0.2,0.7,0.2,1) forwards;animation-delay:.15s;}
+  .hero-anim .hero-rational{opacity:0;display:inline-block;animation:heroRise 1s cubic-bezier(0.2,0.7,0.2,1) forwards;animation-delay:.45s;}
+  .hero-anim .it{opacity:0;display:inline-block;animation:heroRise 1.1s cubic-bezier(0.2,0.7,0.2,1) forwards;animation-delay:1.15s;}
+  .hero-anim .hero-sub2{opacity:0;animation:heroRise 1s cubic-bezier(0.2,0.7,0.2,1) forwards;animation-delay:1.75s;}
+  .hero-anim .hero-cta2{opacity:0;animation:heroRise 1s cubic-bezier(0.2,0.7,0.2,1) forwards;animation-delay:2.05s;}
+  .hero-anim .hero-meta{opacity:0;animation:heroRise 1s cubic-bezier(0.2,0.7,0.2,1) forwards;animation-delay:2.3s;}
+  @media(prefers-reduced-motion:reduce){.hero-anim .hk,.hero-anim .hero-rational,.hero-anim .it,.hero-anim .hero-sub2,.hero-anim .hero-cta2,.hero-anim .hero-meta{opacity:1;animation:none;}}
+  .hero-sub2{font-size:clamp(15.5px,1.6vw,18.5px);color:var(--text-light);max-width:500px;margin-bottom:36px;line-height:1.65;}
+  .hero-cta2{display:flex;gap:16px;flex-wrap:wrap;}
+  .hero-meta{margin-top:28px;font-family:'Montserrat',sans-serif;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-light-mute);}
+  .hero-meta b{color:var(--gold-soft);font-weight:600;}
+  .beacon{position:absolute;top:22%;right:13%;width:10px;height:10px;border-radius:50%;background:var(--gold-soft);z-index:2;box-shadow:0 0 20px 6px rgba(224,183,101,0.7);animation:flicker 4s ease-in-out infinite;}
   @keyframes flicker{0%,100%{opacity:0.35;transform:scale(0.85);}50%{opacity:1;transform:scale(1.15);}}
-  .scroll-hint{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);z-index:3;font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:0.28em;text-transform:uppercase;color:var(--text-light-mute);display:flex;flex-direction:column;align-items:center;gap:10px;}
+  .scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:4;font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:0.28em;text-transform:uppercase;color:var(--text-light-mute);display:flex;flex-direction:column;align-items:center;gap:10px;}
   .scroll-hint .dot{width:1px;height:38px;background:linear-gradient(to bottom,var(--gold),transparent);animation:scrollDot 2.2s ease-in-out infinite;}
   @keyframes scrollDot{0%{opacity:0;transform:translateY(-8px);}50%{opacity:1;}100%{opacity:0;transform:translateY(8px);}}
-  /* hero responsive: composite on desktop, live text on mobile */
+
+  /* hero — tablet/mobile: stack photo over text panel */
   @media(max-width:820px){
-    .hero-composite{display:none;}
-    .hero-mobile{display:block;position:relative;}
-    .hero-mobile .hm-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;display:block;}
-    .hero-mobile-text{background:var(--midnight);padding:40px 22px 54px;text-align:left;}
-    .hero-mobile-text .hk{font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;}
-    .hero-mobile-text h1{font-family:'Cormorant Garamond',serif;font-size:clamp(38px,11vw,56px);font-weight:500;color:var(--ivory);line-height:1.0;margin-bottom:14px;}
-    .hero-mobile-text h1 .it{font-style:italic;color:var(--gold-soft);}
-    .hero-mobile-text p{font-size:15.5px;color:var(--text-light);margin-bottom:30px;}
-    .hero-mobile-text .btn{width:100%;justify-content:center;}
-    .hero-mobile-text .hm-start{margin-top:18px;font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-light-mute);}
-    .hero-mobile-text .hm-start b{color:var(--gold-soft);}
+    .hero{min-height:auto;display:block;}
+    .hero-photo{position:relative;height:auto;aspect-ratio:1/1;min-height:0;max-height:none;}
+    .hero-photo img{object-position:60% 18%;}
+    .hero-veil{background:linear-gradient(to bottom,rgba(26,30,46,0.05) 0%,rgba(26,30,46,0.1) 55%,rgba(26,30,46,0.55) 84%,var(--midnight) 100%);}
+    .beacon{top:16%;right:18%;}
+    .scroll-hint{display:none;}
+    .hero-content{min-height:auto;display:block;padding:30px 22px 50px;background:var(--midnight);margin-top:-1px;}
+    .hero-inner{max-width:none;}
+    .hk{font-size:10px;letter-spacing:0.26em;margin-bottom:18px;}
+    .hk::before{width:24px;}
+    h1.hero-h{font-size:clamp(34px,9vw,52px);margin-bottom:16px;}
+    .hero-sub2{font-size:16px;max-width:none;margin-bottom:28px;}
+    .hero-cta2{flex-direction:column;}
+    .hero-cta2 .btn{width:100%;justify-content:center;}
+    .hero-meta{margin-top:22px;font-size:11px;}
+  }
+  @media(max-width:400px){
+    h1.hero-h{font-size:34px;}
+    .hero-photo{height:46vh;min-height:300px;}
   }
 
   /* ───── SLIDER (zажим) ───── */
@@ -269,6 +286,16 @@
   .about-creds{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px;padding-top:26px;border-top:1px solid var(--line-dark);}
   .about-creds .n{font-family:'Cormorant Garamond',serif;font-size:38px;color:var(--terra);line-height:1;}
   .about-creds .l{font-size:12.5px;color:var(--text-dark-soft);margin-top:6px;line-height:1.4;}
+  /* certificates */
+  .certs{margin-top:30px;}
+  .certs-h{font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:0.24em;text-transform:uppercase;font-weight:700;color:var(--terra);margin-bottom:16px;}
+  .certs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  .cert{position:relative;display:block;border-radius:8px;overflow:hidden;border:1px solid var(--line-dark);background:#fff;box-shadow:0 10px 26px -14px rgba(0,0,0,0.35);text-decoration:none;transition:transform .3s,box-shadow .3s;}
+  .cert:hover{transform:translateY(-3px);box-shadow:0 18px 40px -16px rgba(0,0,0,0.45);}
+  .cert img{width:100%;aspect-ratio:1.4/1;object-fit:contain;background:#f3efe8;display:block;}
+  .cert-cap{position:absolute;left:0;right:0;bottom:0;padding:14px 10px 8px;font-family:'Montserrat',sans-serif;font-size:9.5px;letter-spacing:0.06em;text-transform:uppercase;font-weight:600;color:#fff;background:linear-gradient(to top,rgba(26,30,46,0.88),transparent);}
+  .certs-note{margin-top:12px;font-size:12.5px;color:var(--text-dark-soft);font-style:italic;}
+  @media(max-width:760px){.certs-grid{grid-template-columns:1fr 1fr;}}
   @media(max-width:760px){.about-wrap{grid-template-columns:1fr;gap:32px;}.about-photo{max-width:260px;margin:0 auto;}}
 
   /* ───── OFFER / TARIFFS ───── */
@@ -323,7 +350,31 @@
   .oc-cta{text-align:center;}
   .oc-cta .btn{width:100%;justify-content:center;}
   .oc-cta-fine{margin-top:14px;font-size:12.5px;color:var(--text-light-mute);line-height:1.5;}
-  @media(max-width:560px){.offer-card{padding:34px 22px;}.oc-code-row{flex-direction:column;}.oc-now{font-size:46px;}}
+  /* pricing tiers */
+  .oc-tiers{display:flex;flex-direction:column;gap:10px;margin-bottom:22px;}
+  .oc-tier{display:flex;align-items:center;gap:16px;padding:14px 18px;border-radius:10px;background:rgba(255,255,255,0.02);border:1px solid var(--line-light);}
+  .oc-tier.hot{background:linear-gradient(135deg,rgba(201,150,61,0.16),rgba(201,150,61,0.05));border-color:var(--gold);}
+  .ot-price{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--gold-soft);line-height:1;flex-shrink:0;min-width:118px;}
+  .oc-tier.hot .ot-price{color:var(--gold);}
+  .ot-cond{font-size:13.5px;color:var(--text-light);line-height:1.4;}
+  .ot-cond b{color:var(--ivory);font-weight:600;}
+  .oc-video{display:flex;align-items:center;gap:14px;padding:16px 20px;margin-bottom:24px;border-radius:10px;background:rgba(176,90,58,0.1);border:1px solid rgba(176,90,58,0.34);text-decoration:none;transition:background .3s;}
+  .oc-video:hover{background:rgba(176,90,58,0.18);}
+  .ov-play{flex-shrink:0;width:38px;height:38px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center;font-size:13px;padding-left:3px;}
+  .ov-txt{font-size:13.5px;color:var(--text-light);line-height:1.45;}
+  .ov-txt b{color:var(--gold-soft);font-weight:600;}
+  /* youtube preview embed */
+  .oc-video-wrap{margin-bottom:24px;}
+  .ovw-title{font-size:13.5px;color:var(--text-light);line-height:1.45;margin-bottom:12px;text-align:center;}
+  .ovw-title b{color:var(--gold-soft);font-weight:600;}
+  .ovw-frame{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid var(--line-light);cursor:pointer;background:#000;box-shadow:0 20px 50px -24px rgba(0,0,0,0.7);}
+  .ovw-thumb{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease,opacity .3s;}
+  .ovw-frame:hover .ovw-thumb{transform:scale(1.04);opacity:0.85;}
+  .ovw-play{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;}
+  .ovw-play .tri{width:72px;height:72px;border-radius:50%;background:rgba(176,90,58,0.92);color:#fff;display:grid;place-items:center;font-size:24px;padding-left:5px;box-shadow:0 8px 30px rgba(0,0,0,0.5);transition:transform .3s,background .3s;}
+  .ovw-frame:hover .ovw-play .tri{transform:scale(1.1);background:var(--terra);}
+  .ovw-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  @media(max-width:560px){.offer-card{padding:34px 22px;}.oc-now{font-size:46px;}.ot-price{min-width:96px;font-size:24px;}}
 
   /* ───── FINAL ───── */
   .final-card{max-width:780px;margin:0 auto;text-align:center;background:linear-gradient(165deg,var(--midnight-2),var(--midnight));border:1px solid var(--gold-deep);border-radius:18px;padding:72px 54px;position:relative;overflow:hidden;}
@@ -413,13 +464,81 @@
   .faq-item.open .faq-a{max-height:340px;padding:0 4px 26px;}
 
   @media(max-width:600px){
-    section{padding:90px 0;}
-    .container{padding:0 20px;}
-    .gauge-card{padding:34px 22px;}
+    section{padding:78px 0;}
+    .container{padding:0 18px;}
+    .narrow{padding:0;}
+    h2.title{font-size:clamp(28px,8.5vw,40px);}
+    .eyebrow{font-size:10px;letter-spacing:0.26em;}
+    .lead{font-size:16.5px;}
+    .gauge-card{padding:30px 18px;}
+    .gauge-num{font-size:52px;}
+    .gauge-feedback{font-size:19px;}
+    .gauge-labels{font-size:10px;}
     .hero-inner{padding:120px 20px 80px;}
-    .btn{padding:17px 32px;}
-    .case{flex:0 0 90%;}
-    .breathe-btn{right:14px;bottom:14px;width:56px;height:56px;}
+    .btn{padding:16px 26px;font-size:12px;letter-spacing:0.14em;}
+    .case{flex:0 0 88%;}
+    .breathe-btn{right:14px;bottom:90px;width:54px;height:54px;}
+    /* pains */
+    .pain{padding:20px 22px;gap:14px;}
+    .pain p{font-size:17px;}
+    /* method quote */
+    .m-quote{font-size:21px;padding-left:16px;}
+    .method-row h3{font-size:26px !important;}
+    /* program flip cards */
+    .week-card{height:auto;min-height:380px;perspective:none;}
+    .week-inner{transition:none;transform:none !important;position:relative;}
+    .week-card.flipped .week-inner{transform:none;}
+    .week-face{position:relative;backface-visibility:visible;-webkit-backface-visibility:visible;inset:auto;}
+    .week-back{transform:none;margin-top:10px;}
+    .week-front{border-bottom-left-radius:0;border-bottom-right-radius:0;}
+    .week-back{border-top-left-radius:0;border-top-right-radius:0;}
+    .week-flip-hint{display:none !important;}
+    .week-front h3{font-size:25px;}
+    .week-back .shadow-fear{font-size:22px;}
+    /* cases */
+    .case-before p,.case-after .after-q{font-size:18px;}
+    .case-who{padding:18px 24px;font-size:11px;}
+    .case-before,.case-after,.case-mech{padding:26px 24px;}
+    /* roots wings */
+    .rw-list li{font-size:15.5px;}
+    /* about */
+    .about-name{font-size:34px;}
+    .about-quote{font-size:19px;}
+    .about-creds .n{font-size:32px;}
+    /* offer */
+    .offer-card{padding:32px 20px;}
+    .oc-now{font-size:44px;}
+    .oc-head h3{font-size:26px;}
+    .oc-price-row{gap:12px;}
+    /* countdown */
+    .countdown{gap:8px;}
+    .cd-cell{min-width:0;flex:1;padding:14px 8px;}
+    .cd-num{font-size:32px;}
+    .cd-lbl{font-size:8px;letter-spacing:0.1em;}
+    /* format */
+    .fmt-cell{padding:26px 16px;}
+    .fmt-cell .fn{font-size:32px;}
+    /* faq */
+    .faq-q{font-size:19px;padding:20px 2px;gap:14px;}
+    .faq-q .tog{width:28px;height:28px;font-size:16px;}
+    .faq-item.open .faq-a{max-height:520px;}
+    /* seats */
+    .seats{flex-direction:column;gap:12px;padding:18px 20px;text-align:center;}
+    /* final */
+    .final-card{padding:46px 24px;}
+    /* not for you */
+    .nfy{padding:28px 24px;}
+    .nfy h3{font-size:23px;}
+    .nfy ul li{font-size:14.5px;}
+    /* throne */
+    .throne-img{max-width:240px;}
+  }
+  @media(max-width:380px){
+    h2.title{font-size:26px;}
+    .hero-mobile-text h1{font-size:34px;}
+    .cd-num{font-size:26px;}
+    .oc-now{font-size:38px;}
+    .btn{padding:15px 20px;}
   }
 </style>
 </head>
@@ -428,23 +547,25 @@
 <div class="progress" id="progress"></div>
 
 <div class="sticky-cta" id="stickyCta">
-  <div class="sc-text"><strong>«Опора на себя»</strong> · <span class="sc-mute">осталось 5 из 12 мест</span></div>
-  <a href="#offer" class="btn btn-gold">Занять место <span class="arr"></span></a>
+  <div class="sc-text"><strong>«Опора на себя»</strong> · <span class="sc-mute">осталось 10 из 12 мест</span></div>
+  <a href="#offer" class="btn btn-gold">Занять своё место в группе <span class="arr"></span></a>
 </div>
 
 <!-- ═══════════ HERO ═══════════ -->
-<header class="hero" data-screen-label="01 Hero">
-  <a class="hero-composite" href="#offer" aria-label="Головой вы всё понимаете. Будем переучивать тело. Занять своё место">
-    <img src="images/hero_anna.png" alt="Телесно-эмоциональный практикум «Опора на себя» — головой вы всё понимаете, будем переучивать тело">
-  </a>
-  <div class="hero-mobile">
-    <img class="hm-photo" src="images/hero_anna.png" alt="Анна — ведущая практикума">
-    <div class="hero-mobile-text">
-      <div class="hk">Телесно-эмоциональный практикум</div>
-      <h1>Головой вы<br>всё понимаете.<br><span class="it">Будем переучивать тело.</span></h1>
-      <p>Для женщин, которые всё про себя поняли — но в реальной ситуации снова замолкают, соглашаются и выбирают не себя.</p>
-      <a href="#offer" class="btn btn-gold">Занять своё место <span class="arr"></span></a>
-      <div class="hm-start">Старт <b>15 июля</b> · осталось <b>8 мест</b></div>
+<header class="hero hero-anim" data-screen-label="01 Hero">
+  <div class="hero-photo">
+    <img src="images/anna.jpg" alt="Анна — ведущая телесно-эмоционального практикума, побережье Амальфи на рассвете">
+    <span class="hero-veil"></span>
+    <span class="beacon"></span>
+  </div>
+  <div class="hero-content">
+    <div class="hero-inner">
+      <h1 class="hero-h"><span class="hero-rational">Головой вы всё понимаете,<br>но тело продолжает жить<br>по чужому сценарию</span><br><span class="it">Время сбросить этот балласт</span></h1>
+      <p class="hero-sub2">Бережный телесно-эмоциональный практикум с Анной. За 4 недели мы поможем вашему телу сбросить накопленное напряжение, вернуть право выбирать себя и говорить «нет» без удушающего чувства вины.</p>
+      <div class="hero-cta2">
+        <a href="#offer" class="btn btn-gold">Занять своё место <span class="arr"></span></a>
+      </div>
+      <div class="hero-meta">Старт <b>15 июля</b> · осталось <b>8 мест</b></div>
     </div>
   </div>
 </header>
@@ -459,26 +580,36 @@
         <img src="images/anna.jpg" alt="Анна — психолог, ведущая практикума">
       </div>
       <div class="rev" style="--d:120ms">
-        <div class="about-name">Анна</div>
-        <div class="about-role">Квантовый психолог · проводник многомерной трансформации</div>
-        <p>Я работаю на стыке классической доказательной психологии, телесного подхода и квантовой трансформации. Моя задача — не просто выслушать и «покопаться в боли», а помочь вам <strong>разобрать старые сценарии до атомов и собрать себя заново</strong> — в ресурсном, сильном, целостном состоянии.</p>
+        <div class="about-name">Анна Тунгулина</div>
+        <div class="about-role">Практический психолог · специалист по телесно-эмоциональной интеграции</div>
+        <p>Я работаю на стыке доказательной психотерапии (КПТ, ЭОТ) и телесно-ориентированного подхода. Моя задача — не просто выслушать, а помочь вашей нервной системе <strong>прожить новый опыт безопасности</strong>. Мы не будем копаться в боли ради боли — мы мягко разберём старые сценарии и вернём вашему телу его естественную силу и устойчивость.</p>
         <div class="about-quote">«Вы не можете насильно спасти близких. Но вы можете стать домом для самой себя — и тогда мир вокруг перестраивается автоматически».</div>
 
         <div class="facts-grid">
           <div class="fact"><div class="ft">6+ лет</div><div class="fd">практики: сотни сценариев и бережное сопровождение через кризис</div></div>
           <div class="fact"><div class="ft">2500+ часов</div><div class="fd">личной терапии и супервизии — я чиста и стабильна как проводник</div></div>
-          <div class="fact"><div class="ft">Интегративный метод</div><div class="fd">КПТ, тело, ЭОТ, квантовая терапия — ум, тело и эмоции одновременно</div></div>
+          <div class="fact"><div class="ft">Интегративный метод</div><div class="fd">КПТ, ЭОТ, телесная терапия — бережная работа с умом, эмоциями и мышечными зажимами одновременно</div></div>
           <div class="fact"><div class="ft">Созависимость и выгорание</div><div class="fd">моя специализация — когда сильная женщина теряет себя в других</div></div>
         </div>
 
+        <div class="certs">
+          <div class="certs-h">Дипломы и сертификаты</div>
+          <div class="certs-grid">
+            <a class="cert" href="images/cert-diplom.jpg" target="_blank" rel="noopener"><img src="images/cert-diplom.jpg" alt="Сертификат — Институт современной психологии, Анна Тунгулина"><span class="cert-cap">Институт современной психологии</span></a>
+            <a class="cert" href="images/cert-omkara.jpg" target="_blank" rel="noopener"><img src="images/cert-omkara.jpg" alt="Сертификат Omkara — квантовая психология"><span class="cert-cap">Квантовая психология · Omkara</span></a>
+            <a class="cert" href="images/cert-mba.jpg" target="_blank" rel="noopener"><img src="images/cert-mba.jpg" alt="Диплом MBA — Psychology of Business"><span class="cert-cap">MBA · Psychology of Business</span></a>
+          </div>
+          <div class="certs-note">Дипломы выданы на имя Тунгулиной Анны Евгеньевны · нажмите, чтобы рассмотреть</div>
+        </div>
+
         <div class="edu" id="eduAcc">
-          <div class="edu-q"><span>Образование и сертификация</span><span class="et">+</span></div>
+          <div class="edu-q"><span>Направления и методы</span><span class="et">+</span></div>
           <div class="edu-a">
             <ul>
               <li><strong>Базовое образование:</strong> диплом практического психолога</li>
               <li><strong>Телесно-ориентированная психотерапия</strong> (ТОП)</li>
               <li><strong>Эмоционально-образная терапия</strong> (ЭОТ)</li>
-              <li><strong>Квантовая психология</strong> и работа с состоянием</li>
+              <li><strong>Интегративный подход:</strong> быстрая работа с подсознанием через телесные и эмоциональные образы</li>
               <li><strong>Транзактный анализ</strong> и работа со сценариями жизни</li>
             </ul>
           </div>
@@ -603,9 +734,9 @@
       <div class="week-card rev" tabindex="0">
         <div class="week-inner">
           <div class="week-face week-front">
-            <div class="week-no">Неделя 01 · Опора</div>
-            <h3>Кто я без ролей</h3>
-            <p>Пирамида приоритетов: вы обнаруживаете, на каком месте в собственной жизни находитесь. Возвращаем контакт с телом и его сигналами.</p>
+            <div class="week-no">Неделя 01 · Возвращение домой</div>
+            <h3>Кто я под слоем чужих ожиданий</h3>
+            <p>Бережная диагностика «Пирамида приоритетов». Мы мягко исследуем, где в вашей жизни находится ваше собственное «Я», и возвращаем телу базовое ощущение безопасности.</p>
             <div class="week-result">После этой недели вы впервые почувствуете себя в собственной жизни на первом месте, а не последнем.</div>
             <span class="week-flip-hint"><span class="ic">+</span> Заглянуть в тень недели</span>
           </div>
@@ -620,9 +751,9 @@
       <div class="week-card rev" style="--d:100ms" tabindex="0">
         <div class="week-inner">
           <div class="week-face week-front">
-            <div class="week-no">Неделя 02 · Сброс балласта</div>
-            <h3>Разжать кулак</h3>
-            <p>«Психологический развод» с чужими ожиданиями и ролью спасателя. Техника снятия ограничений — тело впервые за годы расслабляет плечи.</p>
+            <div class="week-no">Неделя 02 · Разжатый кулак</div>
+            <h3>Освобождение от чужого груза</h3>
+            <p>Экологичный выход из роли спасателя и «хорошей девочки». Простые телесные практики, которые позволяют буквально физически сбросить груз с плеч и шеи.</p>
             <div class="week-result">После этой недели вы впервые почувствуете, что ваше «нет» — это не предательство.</div>
             <span class="week-flip-hint"><span class="ic">+</span> Заглянуть в тень недели</span>
           </div>
@@ -637,9 +768,9 @@
       <div class="week-card rev" style="--d:200ms" tabindex="0">
         <div class="week-inner">
           <div class="week-face week-front">
-            <div class="week-no">Неделя 03 · Корни</div>
-            <h3>Право быть собой</h3>
-            <p>Трансформация опыта: находим воспоминание, где тело решило «чтобы любили — надо быть удобной». Перезаписываем этот сценарий.</p>
+            <div class="week-no">Неделя 03 · Тёплые корни</div>
+            <h3>Право быть живой, а не удобной</h3>
+            <p>Бережная работа с детскими решениями. Мы находим ту точку, где тело решило сжаться, чтобы выжить, и даём ему новый опыт: вас можно любить настоящей.</p>
             <div class="week-result">После этой недели вы разрешите себе быть живой, а не удобной — и увидите, что вас не разлюбили.</div>
             <span class="week-flip-hint"><span class="ic">+</span> Заглянуть в тень недели</span>
           </div>
@@ -654,9 +785,9 @@
       <div class="week-card rev" style="--d:300ms" tabindex="0">
         <div class="week-inner">
           <div class="week-face week-front">
-            <div class="week-no">Неделя 04 · Крылья</div>
-            <h3>Голос, деньги, проявление</h3>
-            <p>Поведенческие эксперименты: закрепляем навык внутренней опоры без оглядки на чужое мнение. Отрабатываем на практике, как ставить свои интересы в приоритет: называть цену вслух, обозначать потребности, проявляться. Сначала в безопасности группы — потом в жизни.</p>
+            <div class="week-no">Неделя 04 · Свободные крылья</div>
+            <h3>Голос, проявление и личные границы</h3>
+            <p>Закрепление устойчивости в безопасном пространстве группы. Мы учимся говорить о своих желаниях, называть ценность своей работы и обозначать границы — спокойно, без дрожи в голосе и без чувства вины.</p>
             <div class="week-result">После этой недели вы назовёте свою цену и попросите о своём — без дрожи и желания извиниться.</div>
             <span class="week-flip-hint"><span class="ic">+</span> Заглянуть в тень недели</span>
           </div>
@@ -757,11 +888,11 @@
     <div class="eyebrow rev" style="margin-top:90px;">Частые вопросы</div>
     <h2 class="title center rev" style="--d:80ms">Сомневаетесь? Это нормально</h2>
     <div class="faq-list">
-      <div class="faq-item rev"><div class="faq-q"><span>А если я интроверт и боюсь групп?</span><span class="tog">+</span></div><div class="faq-a">Группа камерная — до 12 человек, и никто никого не заставляет говорить. Вы можете быть ровно настолько активны, насколько готовы. Многие интроверты отмечают, что именно здесь впервые почувствовали себя в безопасности — потому что пространство держится бережно.</div></div>
-      <div class="faq-item rev"><div class="faq-q"><span>Нужно ли включать камеру?</span><span class="tog">+</span></div><div class="faq-a">Желательно — телесная работа идёт глубже, когда мы видим друг друга. Но это не жёсткое требование: если в какой-то момент вам нужно побыть с выключенной камерой, это нормально и безопасно.</div></div>
+      <div class="faq-item rev"><div class="faq-q"><span>А если я интроверт и боюсь групп?</span><span class="tog">+</span></div><div class="faq-a">Наш практикум построен на принципе абсолютной бережности. Группа ограничена 12 участницами. У нас действует правило «активного молчания»: вы имеете полное право не произносить ни слова вслух, не делиться личным и проходить все процессы молча, работая в своей тетради. Ваше присутствие — уже терапевтично.</div></div>
+      <div class="faq-item rev"><div class="faq-q"><span>Нужно ли включать камеру?</span><span class="tog">+</span></div><div class="faq-a">Вы можете присутствовать с выключенной камерой и микрофоном. Мы создаём пространство, где нет насилия над собой. Если сегодня у вас нет сил показываться миру — просто будьте с нами в режиме слушателя. Это полностью безопасно.</div></div>
       <div class="faq-item rev"><div class="faq-q"><span>Что если я пропущу встречу?</span><span class="tog">+</span></div><div class="faq-a">Все встречи и практики остаются у вас в записи навсегда. Вы сможете пройти материал в своём темпе и вернуться к нему в любой момент после практикума.</div></div>
       <div class="faq-item rev"><div class="faq-q"><span>Чем это отличается от обычной психотерапии?</span><span class="tog">+</span></div><div class="faq-a">Классическая терапия часто работает через осознание и разговор. Здесь мы добавляем телесный уровень: тренируем нервную систему получать новый опыт, а не только понимать его. Это не замена индивидуальной терапии, а мощное дополнение — особенно когда «головой понимаю, а сделать не могу».</div></div>
-      <div class="faq-item rev"><div class="faq-q"><span>У меня нет времени на ещё один курс</span><span class="tog">+</span></div><div class="faq-a">Времени нет как раз потому, что нет опоры — вы тратите силы на то, чтобы быть удобной для всех. Практики короткие (10–15 минут), а фундамент, который вы соберёте за 4 недели, экономит месяцы и годы.</div></div>
+      <div class="faq-item rev"><div class="faq-q"><span>У меня нет времени на ещё один курс</span><span class="tog">+</span></div><div class="faq-a">У вас нет времени именно потому, что ваша нервная система работает в режиме перегрузки, тратя колоссальный ресурс на удержание контроля. Наш практикум — это не учёба, здесь не нужно зубрить теорию. Это 1,5 часа в неделю, которые вы посвящаете легальному отдыху и сбросу напряжения, возвращая себе ресурс прямо в процессе.</div></div>
       <div class="faq-item rev"><div class="faq-q"><span>А вдруг мне не поможет?</span><span class="tog">+</span></div><div class="faq-a">Поэтому есть спокойная гарантия: после первой недели вы возвращаете предоплату, если поймёте, что формат не ваш. Вы ничем не рискуете, кроме шанса наконец почувствовать опору.</div></div>
     </div>
   </div>
@@ -787,9 +918,9 @@
 
     <div class="seats rev">
       <div class="dots">
-        <span class="d taken"></span><span class="d taken"></span><span class="d taken"></span><span class="d taken"></span><span class="d taken"></span><span class="d taken"></span><span class="d taken"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span>
+        <span class="d taken"></span><span class="d taken"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span>
       </div>
-      <div class="txt"><strong>7 из 12 мест занято.</strong> Камерный формат — каждая участница на виду и в поддержке.</div>
+      <div class="txt"><strong>Занято 2 места из 12.</strong> Камерный формат — каждая участница на виду и в поддержке.</div>
     </div>
 
     <div class="offer-card rev">
@@ -800,10 +931,9 @@
 
       <div class="oc-price-row">
         <div class="oc-price">
-          <span class="oc-old" id="ocOld">35 000 ₽</span>
-          <span class="oc-now"><span id="ocNow">35 000</span> ₽</span>
+          <span class="oc-now">35 000 ₽</span>
         </div>
-        <div class="oc-badge" id="ocBadge">— 15 000 ₽ по коду из Zoom</div>
+        <div class="oc-badge">базовая стоимость</div>
       </div>
 
       <ul class="oc-list">
@@ -813,20 +943,34 @@
         <li>Разбор вашей ведущей теневой зоны</li>
       </ul>
 
-      <div class="oc-code">
-        <div class="oc-code-label">Получили кодовое слово на практикуме в Zoom? Введите — и цена изменится</div>
-        <div class="oc-code-row">
-          <input type="text" id="codeInput" placeholder="кодовое слово" autocomplete="off">
-          <button type="button" class="btn btn-ghost oc-code-btn" id="codeBtn">Применить</button>
+      <div class="oc-tiers">
+        <div class="oc-tier hot">
+          <div class="ot-price">20 000 ₽</div>
+          <div class="ot-cond">Для первых <b>5 участниц</b> — успейте занять место</div>
         </div>
-        <div class="oc-code-msg" id="codeMsg"></div>
+        <div class="oc-tier">
+          <div class="ot-price">25 000 ₽</div>
+          <div class="ot-cond">До старта — тем, кто оставит <b>отзыв о вебинаре</b></div>
+        </div>
+        <div class="oc-tier">
+          <div class="ot-price">35 000 ₽</div>
+          <div class="ot-cond">После старта потока — базовая стоимость</div>
+        </div>
+      </div>
+
+      <div class="oc-video-wrap">
+        <div class="ovw-title">Посмотрите вебинар и оставьте отзыв — цена <b>25 000 ₽</b></div>
+        <div class="ovw-frame" id="ytFrame" data-id="2fsQfXI59oY">
+          <img class="ovw-thumb" src="https://i.ytimg.com/vi/2fsQfXI59oY/hqdefault.jpg" alt="Превью вебинара «Опора на себя»" loading="lazy">
+          <span class="ovw-play"><span class="tri">▶</span></span>
+        </div>
       </div>
 
       <div class="oc-cta">
-        <a href="https://t.me/tribute/app?startapp=o5MHkdnn6D5L" target="_blank" rel="noopener" class="btn btn-gold" id="bookBtn">
-          <span id="bookLabel">Забронировать место · предоплата 5 000 ₽</span> <span class="arr"></span>
+        <a href="https://t.me/tribute/app?startapp=sXmL-5MHUtsUqwdh" target="_blank" rel="noopener" class="btn btn-gold">
+          <span>Забронировать место · 5 000 ₽</span> <span class="arr"></span>
         </a>
-        <div class="oc-cta-fine" id="bookFine">Бронь для участников Zoom · предоплата 5 000 ₽ из стоимости 35 000 ₽</div>
+        <div class="oc-cta-fine">Предоплата 5 000 ₽ фиксирует за вами место в группе из 12 человек и замораживает стоимость. Остаток оплачивается перед стартом.</div>
       </div>
     </div>
   </div>
@@ -837,14 +981,14 @@
   <div class="container">
     <div class="final-card rev">
       <h2>Вы уже всё поняли.<br><span class="it">Пора прожить это телом.</span></h2>
-      <p>Знание не изменит жизнь, если в момент выбора вы снова остаётесь не на своей стороне. Дайте своей нервной системе новый опыт — в безопасности, рядом с теми, кто держит пространство.</p>
-      <a href="https://t.me/tribute/app?startapp=o5MHkdnn6D5L" target="_blank" rel="noopener" class="btn btn-gold">Занять своё место в потоке <span class="arr"></span></a>
+      <p>Вы можете прочитать ещё десяток книг, но тело продолжит сжиматься в привычных ситуациях. Дайте своей нервной системе шанс прожить новый опыт — опыт безопасности, устойчивости и тихой силы. Сделайте этот выдох вместе с нами.</p>
+      <a href="https://t.me/tribute/app?startapp=sXmL-5MHUtsUqwdh" target="_blank" rel="noopener" class="btn btn-gold">Разжать кулак и войти <span class="arr"></span></a>
     </div>
   </div>
 </section>
 
 <footer>
-  ✦ «Опора на себя» · телесно-эмоциональный практикум · Анна ✦<br>
+  ✦ «Опора на себя» · телесно-эмоциональный практикум · Анна Тунгулина ✦<br>
   <span style="opacity:0.6;">Не является медицинской услугой. Инструмент психологической поддержки.</span>
 </footer>
 
@@ -860,9 +1004,9 @@
   // ── gauge ──
   const range=document.getElementById('gaugeRange'),num=document.getElementById('gaugeNum'),fb=document.getElementById('gaugeFb'),card=document.getElementById('gaugeCard');
   const msgs={
-    low:'Вы умеете восстанавливаться. Но точно ли это про каждую сферу вашей жизни?',
-    mid:'Тело уже подаёт сигналы: зажим в плечах, поверхностное дыхание. Вы часто выбираете не себя.',
-    high:'Критическое напряжение. Вы живёте из режима «надо выжить». Нервная система — на пределе.'
+    low:'Вы умеете находить баланс, но, возможно, тратите слишком много сил на то, чтобы удерживать эту «правильную» стабильность?',
+    mid:'Тело подаёт сигналы: поднятые плечи, затаённое дыхание. Вы привыкли справляться сами, но внутри копится усталость.',
+    high:'Предельное напряжение. Режим «выживания» включён на максимум. Ваша нервная система истощена, телу жизненно необходим безопасный выдох.'
   };
   function paint(){
     const v=+range.value;num.textContent=v;
@@ -914,43 +1058,13 @@
   bClose.addEventListener('click',closeBreathe);
   bOv.addEventListener('click',e=>{if(e.target===bOv)closeBreathe();});
 
-  // ── code word ──
+  // ── youtube facade ──
   (function(){
-    const inp=document.getElementById('codeInput'),btn=document.getElementById('codeBtn'),msg=document.getElementById('codeMsg');
-    const now=document.getElementById('ocNow'),old=document.getElementById('ocOld'),badge=document.getElementById('ocBadge');
-    const bookLabel=document.getElementById('bookLabel'),bookFine=document.getElementById('bookFine');
-    let applied=false;
-    function animatePrice(from,to){
-      const dur=900,t0=performance.now();
-      function step(t){
-        const p=Math.min(1,(t-t0)/dur);
-        const e=1-Math.pow(1-p,3);
-        const v=Math.round((from+(to-from)*e)/100)*100;
-        now.textContent=v.toLocaleString('ru-RU');
-        if(p<1)requestAnimationFrame(step);else now.textContent=to.toLocaleString('ru-RU');
-      }
-      requestAnimationFrame(step);
-    }
-    function apply(){
-      if(applied)return;
-      const v=(inp.value||'').trim().toLowerCase();
-      const codes={'крылья':20000,'опора':25000};
-      if(codes[v]!==undefined){
-        applied=true;
-        const target=codes[v];
-        old.classList.add('show');badge.classList.remove('hide');
-        animatePrice(35000,target);
-        const t=target.toLocaleString('ru-RU');
-        msg.textContent='Промокод принят! Стоимость участия — '+t+' ₽.';msg.className='oc-code-msg ok';
-        badge.textContent='Цена по промокоду';
-        bookLabel.textContent='Забронировать · предоплата 5 000 ₽';
-        bookFine.textContent='Стоимость участия '+t+' ₽. Предоплата 5 000 ₽ закрепляет место, остальное — до старта потока.';
-      }else{
-        msg.textContent='Такого промокода нет. Проверьте написание.';msg.className='oc-code-msg no';
-      }
-    }
-    btn.addEventListener('click',apply);
-    inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();apply();}});
+    const f=document.getElementById('ytFrame');
+    if(f)f.addEventListener('click',()=>{
+      const id=f.dataset.id;
+      f.innerHTML='<iframe src="https://www.youtube.com/embed/'+id+'?autoplay=1&rel=0" title="Вебинар" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen></iframe>';
+    });
   })();
 
   // ── reveal ──
