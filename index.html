@@ -87,7 +87,7 @@
   /* ───── HERO (redesigned, fully responsive) ───── */
   .hero{position:relative;min-height:100vh;background:var(--midnight);overflow:hidden;display:flex;}
   .hero-photo{position:absolute;inset:0;z-index:0;}
-  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:74% center;display:block;}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;}
   .hero-veil{position:absolute;inset:0;z-index:1;background:linear-gradient(105deg,rgba(26,30,46,0.95) 0%,rgba(26,30,46,0.82) 24%,rgba(26,30,46,0.4) 46%,rgba(26,30,46,0.08) 66%,rgba(26,30,46,0) 84%),linear-gradient(to top,rgba(26,30,46,0.9) 0%,rgba(26,30,46,0.45) 22%,rgba(26,30,46,0) 50%);}
   .hero-content{position:relative;z-index:3;width:100%;max-width:1080px;margin:0 auto;padding:120px 32px 78px;display:flex;flex-direction:column;justify-content:flex-end;min-height:100vh;}
   .hero-inner{max-width:540px;}
@@ -118,7 +118,7 @@
   @media(max-width:820px){
     .hero{min-height:auto;display:block;}
     .hero-photo{position:relative;height:auto;aspect-ratio:1/1;min-height:0;max-height:none;}
-    .hero-photo img{object-position:60% 18%;}
+    .hero-photo img{object-position:center;}
     .hero-veil{background:linear-gradient(to bottom,rgba(26,30,46,0.05) 0%,rgba(26,30,46,0.1) 55%,rgba(26,30,46,0.55) 84%,var(--midnight) 100%);}
     .beacon{top:16%;right:18%;}
     .scroll-hint{display:none;}
@@ -547,14 +547,14 @@
 <div class="progress" id="progress"></div>
 
 <div class="sticky-cta" id="stickyCta">
-  <div class="sc-text"><strong>«Опора на себя»</strong> · <span class="sc-mute">осталось 10 из 12 мест</span></div>
-  <a href="#offer" class="btn btn-gold">Занять своё место в группе <span class="arr"></span></a>
+  <div class="sc-text"><strong>«Опора на себя»</strong> · <span class="sc-mute">камерный формат</span></div>
+  <span class="btn btn-gold">Занять своё место в группе <span class="arr"></span></span>
 </div>
 
 <!-- ═══════════ HERO ═══════════ -->
 <header class="hero hero-anim" data-screen-label="01 Hero">
   <div class="hero-photo">
-    <img src="images/anna.jpg" alt="Анна — ведущая телесно-эмоционального практикума, побережье Амальфи на рассвете">
+    <img src="images/hero-bg-nopeople.png" alt="Амальфи на рассвете — побережье в лучах солнца">>
     <span class="hero-veil"></span>
     <span class="beacon"></span>
   </div>
@@ -563,64 +563,13 @@
       <h1 class="hero-h"><span class="hero-rational">Головой вы всё понимаете,<br>но тело продолжает жить<br>по чужому сценарию</span><br><span class="it">Время сбросить этот балласт</span></h1>
       <p class="hero-sub2">Бережный телесно-эмоциональный практикум с Анной. За 4 недели мы поможем вашему телу сбросить накопленное напряжение, вернуть право выбирать себя и говорить «нет» без удушающего чувства вины.</p>
       <div class="hero-cta2">
-        <a href="#offer" class="btn btn-gold">Занять своё место <span class="arr"></span></a>
+        <span class="btn btn-gold">Занять своё место <span class="arr"></span></span>
       </div>
-      <div class="hero-meta">Старт <b>15 июля</b> · осталось <b>8 мест</b></div>
     </div>
   </div>
 </header>
 
-<!-- ═══════════ ABOUT ANNA (2nd block) ═══════════ -->
-<section class="on-light" data-screen-label="02 Автор">
-  <div class="container">
-    <div class="eyebrow rev">Кто ведёт практикум</div>
-    <h2 class="title center rev" style="--d:60ms;max-width:880px;margin:0 auto;">«Я не буду учить вас жить.<br>Я помогу <em class="terra">вспомнить</em>, как это —<br>опираться на себя».</h2>
-    <div class="about-wrap" style="margin-top:54px;">
-      <div class="about-photo rev">
-        <img src="images/anna.jpg" alt="Анна — психолог, ведущая практикума">
-      </div>
-      <div class="rev" style="--d:120ms">
-        <div class="about-name">Анна Тунгулина</div>
-        <div class="about-role">Практический психолог · специалист по телесно-эмоциональной интеграции</div>
-        <p>Я работаю на стыке доказательной психотерапии (КПТ, ЭОТ) и телесно-ориентированного подхода. Моя задача — не просто выслушать, а помочь вашей нервной системе <strong>прожить новый опыт безопасности</strong>. Мы не будем копаться в боли ради боли — мы мягко разберём старые сценарии и вернём вашему телу его естественную силу и устойчивость.</p>
-        <div class="about-quote">«Вы не можете насильно спасти близких. Но вы можете стать домом для самой себя — и тогда мир вокруг перестраивается автоматически».</div>
-
-        <div class="facts-grid">
-          <div class="fact"><div class="ft">6+ лет</div><div class="fd">практики: сотни сценариев и бережное сопровождение через кризис</div></div>
-          <div class="fact"><div class="ft">2500+ часов</div><div class="fd">личной терапии и супервизии — я чиста и стабильна как проводник</div></div>
-          <div class="fact"><div class="ft">Интегративный метод</div><div class="fd">КПТ, ЭОТ, телесная терапия — бережная работа с умом, эмоциями и мышечными зажимами одновременно</div></div>
-          <div class="fact"><div class="ft">Созависимость и выгорание</div><div class="fd">моя специализация — когда сильная женщина теряет себя в других</div></div>
-        </div>
-
-        <div class="certs">
-          <div class="certs-h">Дипломы и сертификаты</div>
-          <div class="certs-grid">
-            <a class="cert" href="images/cert-diplom.jpg" target="_blank" rel="noopener"><img src="images/cert-diplom.jpg" alt="Сертификат — Институт современной психологии, Анна Тунгулина"><span class="cert-cap">Институт современной психологии</span></a>
-            <a class="cert" href="images/cert-omkara.jpg" target="_blank" rel="noopener"><img src="images/cert-omkara.jpg" alt="Сертификат Omkara — квантовая психология"><span class="cert-cap">Квантовая психология · Omkara</span></a>
-            <a class="cert" href="images/cert-mba.jpg" target="_blank" rel="noopener"><img src="images/cert-mba.jpg" alt="Диплом MBA — Psychology of Business"><span class="cert-cap">MBA · Psychology of Business</span></a>
-          </div>
-          <div class="certs-note">Дипломы выданы на имя Тунгулиной Анны Евгеньевны · нажмите, чтобы рассмотреть</div>
-        </div>
-
-        <div class="edu" id="eduAcc">
-          <div class="edu-q"><span>Направления и методы</span><span class="et">+</span></div>
-          <div class="edu-a">
-            <ul>
-              <li><strong>Базовое образование:</strong> диплом практического психолога</li>
-              <li><strong>Телесно-ориентированная психотерапия</strong> (ТОП)</li>
-              <li><strong>Эмоционально-образная терапия</strong> (ЭОТ)</li>
-              <li><strong>Интегративный подход:</strong> быстрая работа с подсознанием через телесные и эмоциональные образы</li>
-              <li><strong>Транзактный анализ</strong> и работа со сценариями жизни</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ GAUGE ═══════════ -->
-<section class="on-dark" id="gauge" data-screen-label="03 Зажим">
+<!-- ═══════════ RECOGNITION ═══════════ -->
   <div class="container">
     <div class="eyebrow rev">Микро-диагностика</div>
     <h2 class="title center rev" style="--d:80ms">Где сейчас ваше тело?</h2>
@@ -709,7 +658,7 @@
 
     <div class="method-row rev" style="margin-top:80px;">
       <div class="group-format">
-        <div class="gf-row"><span class="gf-n">до 12</span><span class="gf-l">человек в группе — камерный круг, где видно каждую</span></div>
+        <div class="gf-row"><span class="gf-n">камерная</span><span class="gf-l">группа — видно каждую</span></div>
         <div class="gf-row"><span class="gf-n">2×</span><span class="gf-l">живых Zoom-занятия каждую неделю</span></div>
         <div class="gf-row"><span class="gf-n">чат</span><span class="gf-l">поддержки между встречами — вы не остаётесь одна</span></div>
         <div class="gf-row"><span class="gf-n">лично</span><span class="gf-l">Анна отвечает сама, а не ассистенты</span></div>
@@ -867,7 +816,7 @@
         <li><span class="ic">✓</span><span><strong>Тихая внутренняя безопасность.</strong> Когда одиночество перестаёт пугать и становится домом.</span></li>
       </ul>
     </div>
-    <div class="center rw-cta rev"><a href="#offer" class="btn btn-gold">Занять своё место <span class="arr"></span></a></div>
+    <div class="center rw-cta rev"><span class="btn btn-gold">Занять своё место <span class="arr"></span></span></div>
   </div>
 </section>
 
@@ -880,7 +829,7 @@
     <div class="fmt-grid">
       <div class="fmt-cell rev"><div class="fn">4</div><div class="fl">недели глубокой работы с нервной системой</div></div>
       <div class="fmt-cell rev" style="--d:80ms"><div class="fn">2×</div><div class="fl">живые встречи в Zoom каждую неделю</div></div>
-      <div class="fmt-cell rev" style="--d:160ms"><div class="fn">12</div><div class="fl">мест в группе — камерный круг, все на виду</div></div>
+      <div class="fmt-cell rev" style="--d:160ms"><div class="fn">—</div><div class="fl">камерная группа, все на виду</div></div>
       <div class="fmt-cell rev" style="--d:240ms"><div class="fn">15<span style="font-size:20px;">мин</span></div><div class="fl">короткие телесные практики между встречами</div></div>
     </div>
 
@@ -894,95 +843,6 @@
       <div class="faq-item rev"><div class="faq-q"><span>Чем это отличается от обычной психотерапии?</span><span class="tog">+</span></div><div class="faq-a">Классическая терапия часто работает через осознание и разговор. Здесь мы добавляем телесный уровень: тренируем нервную систему получать новый опыт, а не только понимать его. Это не замена индивидуальной терапии, а мощное дополнение — особенно когда «головой понимаю, а сделать не могу».</div></div>
       <div class="faq-item rev"><div class="faq-q"><span>У меня нет времени на ещё один курс</span><span class="tog">+</span></div><div class="faq-a">У вас нет времени именно потому, что ваша нервная система работает в режиме перегрузки, тратя колоссальный ресурс на удержание контроля. Наш практикум — это не учёба, здесь не нужно зубрить теорию. Это 1,5 часа в неделю, которые вы посвящаете легальному отдыху и сбросу напряжения, возвращая себе ресурс прямо в процессе.</div></div>
       <div class="faq-item rev"><div class="faq-q"><span>А вдруг мне не поможет?</span><span class="tog">+</span></div><div class="faq-a">Поэтому есть спокойная гарантия: после первой недели вы возвращаете предоплату, если поймёте, что формат не ваш. Вы ничем не рискуете, кроме шанса наконец почувствовать опору.</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ OFFER ═══════════ -->
-<section class="offer" id="offer" data-screen-label="09 Тарифы">
-  <div class="container">
-    <div class="eyebrow rev">Ваше место уже ждёт</div>
-    <h2 class="title center rev" style="--d:80ms;color:var(--ivory);">Займите своё место<br>в следующем потоке</h2>
-
-    <div class="throne-img rev" style="--d:160ms"><img src="images/trigger_7_throne.jpg" alt="Трон в луче света — ваше место"></div>
-
-    <div class="rev">
-      <div class="countdown" id="countdown">
-        <div class="cd-cell"><div class="cd-num" id="cdD">--</div><div class="cd-lbl">дней</div></div>
-        <div class="cd-cell"><div class="cd-num" id="cdH">--</div><div class="cd-lbl">часов</div></div>
-        <div class="cd-cell"><div class="cd-num" id="cdM">--</div><div class="cd-lbl">минут</div></div>
-        <div class="cd-cell"><div class="cd-num" id="cdS">--</div><div class="cd-lbl">секунд</div></div>
-      </div>
-      <div class="cd-start" id="cdStart">до старта потока</div>
-    </div>
-
-    <div class="seats rev">
-      <div class="dots">
-        <span class="d taken"></span><span class="d taken"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span>
-      </div>
-      <div class="txt"><strong>Занято 2 места из 12.</strong> Камерный формат — каждая участница на виду и в поддержке.</div>
-    </div>
-
-    <div class="offer-card rev">
-      <div class="oc-head">
-        <h3>Практикум «Опора на себя»</h3>
-        <p class="oc-sub">4 недели · камерная группа · все техники и практики</p>
-      </div>
-
-      <div class="oc-price-row">
-        <div class="oc-price">
-          <span class="oc-now">35 000 ₽</span>
-        </div>
-        <div class="oc-badge">базовая стоимость</div>
-      </div>
-
-      <ul class="oc-list">
-        <li>4 недели телесно-эмоциональной работы с нервной системой</li>
-        <li>Все техники, практики и материалы — остаются с вами навсегда</li>
-        <li>Камерная группа до 12 человек и поддержка в чате</li>
-        <li>Разбор вашей ведущей теневой зоны</li>
-      </ul>
-
-      <div class="oc-tiers">
-        <div class="oc-tier hot">
-          <div class="ot-price">20 000 ₽</div>
-          <div class="ot-cond">Для первых <b>5 участниц</b> — успейте занять место</div>
-        </div>
-        <div class="oc-tier">
-          <div class="ot-price">25 000 ₽</div>
-          <div class="ot-cond">До старта — тем, кто оставит <b>отзыв о вебинаре</b></div>
-        </div>
-        <div class="oc-tier">
-          <div class="ot-price">35 000 ₽</div>
-          <div class="ot-cond">После старта потока — базовая стоимость</div>
-        </div>
-      </div>
-
-      <div class="oc-video-wrap">
-        <div class="ovw-title">Посмотрите вебинар и оставьте отзыв — цена <b>25 000 ₽</b></div>
-        <div class="ovw-frame" id="ytFrame" data-id="2fsQfXI59oY">
-          <img class="ovw-thumb" src="https://i.ytimg.com/vi/2fsQfXI59oY/hqdefault.jpg" alt="Превью вебинара «Опора на себя»" loading="lazy">
-          <span class="ovw-play"><span class="tri">▶</span></span>
-        </div>
-      </div>
-
-      <div class="oc-cta">
-        <a href="https://t.me/tribute/app?startapp=sXmL-5MHUtsUqwdh" target="_blank" rel="noopener" class="btn btn-gold">
-          <span>Забронировать место · 5 000 ₽</span> <span class="arr"></span>
-        </a>
-        <div class="oc-cta-fine">Предоплата 5 000 ₽ фиксирует за вами место в группе из 12 человек и замораживает стоимость. Остаток оплачивается перед стартом.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ FINAL ═══════════ -->
-<section class="on-dark" data-screen-label="10 Финал">
-  <div class="container">
-    <div class="final-card rev">
-      <h2>Вы уже всё поняли.<br><span class="it">Пора прожить это телом.</span></h2>
-      <p>Вы можете прочитать ещё десяток книг, но тело продолжит сжиматься в привычных ситуациях. Дайте своей нервной системе шанс прожить новый опыт — опыт безопасности, устойчивости и тихой силы. Сделайте этот выдох вместе с нами.</p>
-      <a href="https://t.me/tribute/app?startapp=sXmL-5MHUtsUqwdh" target="_blank" rel="noopener" class="btn btn-gold">Разжать кулак и войти <span class="arr"></span></a>
     </div>
   </div>
 </section>
@@ -1075,13 +935,11 @@
   document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length>1){const t=document.querySelector(id);if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}}}));
 
   // ── scroll progress + sticky CTA + parallax ──
-  const prog=document.getElementById('progress'),sticky=document.getElementById('stickyCta'),offerSec=document.getElementById('offer'),heroBg=document.querySelector('.hero-bg img');
+  const prog=document.getElementById('progress'),sticky=document.getElementById('stickyCta'),heroBg=document.querySelector('.hero-bg img');
   function onScroll(){
     const st=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
     prog.style.width=(h>0?(st/h*100):0)+'%';
-    // sticky appears after hero, hides over offer & footer
-    const offerTop=offerSec.getBoundingClientRect().top;
-    if(st>window.innerHeight*0.9 && offerTop>window.innerHeight*0.4){sticky.classList.add('show');}
+    if(st>window.innerHeight*0.9){sticky.classList.add('show');}
     else{sticky.classList.remove('show');}
     if(heroBg && st<window.innerHeight){heroBg.style.transform='translateY('+(st*0.18)+'px) scale(1.05)';}
   }
@@ -1095,19 +953,6 @@
       if(!open)it.classList.add('open');
     });
   });
-
-  // ── countdown (next Monday 19:00, or rolling 11 days) ──
-  (function(){
-    const d=document.getElementById('cdD'),h=document.getElementById('cdH'),m=document.getElementById('cdM'),s=document.getElementById('cdS'),start=document.getElementById('cdStart');
-    let target=new Date();target.setDate(target.getDate()+11);target.setHours(19,0,0,0);
-    function tick(){
-      const now=new Date(),diff=target-now;
-      if(diff<=0){start.textContent='Поток стартует совсем скоро';d.textContent=h.textContent=m.textContent=s.textContent='0';return;}
-      const dd=Math.floor(diff/86400000),hh=Math.floor(diff%86400000/3600000),mm=Math.floor(diff%3600000/60000),ss=Math.floor(diff%60000/1000);
-      d.textContent=dd;h.textContent=String(hh).padStart(2,'0');m.textContent=String(mm).padStart(2,'0');s.textContent=String(ss).padStart(2,'0');
-    }
-    tick();setInterval(tick,1000);
-  })();
 
 </script>
 </body>
